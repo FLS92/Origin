@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://cafe-loule.fr/cdn/shop/files/Cafe_LouLe_Logo.svg?v=1756610202"
   },
-  "scrapedAt": "2026-11-16T13:33:12Z",
+  "scrapedAt": "2026-11-23T15:54:26Z",
   "products": [
     {
       "id": "cafe-loule-cold-brew-palermo-1",
@@ -47,7 +47,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:31Z",
-      "lastSeenAt": "2026-11-16T13:33:12Z"
+      "lastSeenAt": "2026-11-23T15:54:26Z"
     },
     {
       "id": "cafe-loule-pack-decouverte-loule",
@@ -80,7 +80,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:31Z",
-      "lastSeenAt": "2026-11-16T13:33:12Z"
+      "lastSeenAt": "2026-11-23T15:54:26Z"
     },
     {
       "id": "cafe-loule-veludo-bresil",
@@ -113,7 +113,40 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:59Z",
-      "lastSeenAt": "2026-11-16T13:33:12Z"
+      "lastSeenAt": "2026-11-23T15:54:26Z"
+    },
+    {
+      "id": "cafe-loule-coffret-gourmand",
+      "name": "Coffret gourmand",
+      "originCountry": null,
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0915/2066/3879/files/IMG_3074.heic?v=1795015809",
+      "retailers": [
+        {
+          "site": "Café Loulé",
+          "url": "https://cafe-loule.fr/products/coffret-gourmand",
+          "price": 20.0,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-23T15:54:26Z",
+      "lastSeenAt": "2026-11-23T15:54:26Z"
     }
   ]
 }

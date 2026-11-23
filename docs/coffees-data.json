@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-16T13:34:38Z",
+  "generatedAt": "2026-11-23T15:55:49Z",
   "roasterCount": 66,
-  "coffeeCount": 1068,
+  "coffeeCount": 1080,
   "roasters": {
     "anbassa": {
       "name": "Anbassa",
@@ -570,7 +570,7 @@
         {
           "site": "Anbassa",
           "url": "https://anbassa.fr/boutique/cafes/cafe-exception-namisuni-ouganda/",
-          "price": "Rupture de stock",
+          "price": "14,40 €",
           "note": "à partir de"
         }
       ]
@@ -652,33 +652,6 @@
           "site": "Arlo's Coffee",
           "url": "https://arloscoffee.com/products/ouganda-jukia",
           "price": "5,00 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "arlo-s-coffee-equateur-tulipe",
-      "roasterId": "arlo-s-coffee",
-      "name": "EQUATEUR - TULIPE",
-      "origin": "Équateur · Pichincha",
-      "originCountry": "Équateur",
-      "process": "Lavé",
-      "usage": "Espresso",
-      "variety": "Arabica",
-      "producer": "Projet Café 1600 (Mateo Patiño, Gilda Carrascal, Andrés Dávalos)",
-      "score": 84,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Agrumes, Amandes, Pain grillé",
-      "desc": "Ce café d'Équateur cultivé en altitude dans la région de Pichincha présente un profil expressif et équilibré, avec des notes d'agrumes, d'amandes et de pain grillé, bénéficiant de conditions climatiques unique en forêt de nuages.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0076/6374/7149/files/Visuel_sachet_Equateur.png?v=1784061231",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Arlo's Coffee",
-          "url": "https://arloscoffee.com/products/equateur-tulipe",
-          "price": "6,00 €",
           "note": "à partir de"
         }
       ]
@@ -1407,7 +1380,7 @@
         {
           "site": "Bel Horizon Coffee Roasters",
           "url": "https://belhorizon.coffee/products/cordillera-del-fuego",
-          "price": "29,00 €",
+          "price": "28,00 €",
           "note": "à partir de"
         }
       ]
@@ -1515,7 +1488,7 @@
         {
           "site": "Bel Horizon Coffee Roasters",
           "url": "https://belhorizon.coffee/products/superposition-2027-03-watermelon-co-ferment-filter",
-          "price": "15,00 €",
+          "price": "14,00 €",
           "note": "à partir de"
         }
       ]
@@ -2007,36 +1980,9 @@
       ]
     },
     {
-      "id": "cafe-1802-gasharu-rwanda-washed",
-      "roasterId": "cafe-1802",
-      "name": "Gasharu - Rwanda - Lavé",
-      "origin": "Rwanda · Nyamasheke",
-      "originCountry": "Rwanda",
-      "process": "L avé séché sur des lits africains",
-      "usage": "Omni",
-      "variety": "Bourbon rouge",
-      "producer": "Gasharu",
-      "score": 86,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Cassis, caramel",
-      "desc": "Café rwandais de la coopérative Gasharu, cultivé à haute altitude dans la région de Nyamasheke. Issu d'une initiative valorisant le travail des productrices, il offre des notes de cassis et caramel.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/GASHARU.png?v=1781606405",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Café 1802",
-          "url": "https://cafe1802.fr/products/gasharu-rwanda-washed",
-          "price": "8,75 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "cafe-1802-buena-vista-colombie",
       "roasterId": "cafe-1802",
-      "name": "RIGOBERTO - Colombie - fermentation  oxydative",
+      "name": "Rigoberto - Colombie - Pacamara fermentation  oxydative",
       "origin": "Colombie · Salando Blanco, Huila",
       "originCountry": "Colombie",
       "process": "Fermentation oxydative",
@@ -2049,7 +1995,7 @@
       "roast": null,
       "flavors": null,
       "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/ribogerto.png?v=1789638823",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/ribogerto.png?v=1795181772",
       "available": true,
       "retailers": [
         {
@@ -2076,7 +2022,7 @@
       "roast": null,
       "flavors": null,
       "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/San_Miguel_e7db059b-5131-49d7-b1f7-2bd7279d7fba.png?v=1781606743",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/San_Miguel_e7db059b-5131-49d7-b1f7-2bd7279d7fba.png?v=1795181891",
       "available": true,
       "retailers": [
         {
@@ -2103,7 +2049,7 @@
       "roast": null,
       "flavors": null,
       "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/Gaseke.png?v=1790691134",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/Gaseke.png?v=1795181740",
       "available": true,
       "retailers": [
         {
@@ -3379,6 +3325,33 @@
           "site": "Café Chulo",
           "url": "https://cafechulo.fr/boutique/cafe-movil/cafe-vrac/la-bolsa-pacamara-natural-vrac/",
           "price": "65,00 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "cafe-chulo-coope-tinamit-atitlan-vrac",
+      "roasterId": "cafe-chulo",
+      "name": "Coope Tinamit – Atitlán – vrac",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": null,
+      "available": true,
+      "retailers": [
+        {
+          "site": "Café Chulo",
+          "url": "https://cafechulo.fr/boutique/cafe-movil/cafe-vrac/coope-tinamit-atitlan-vrac/",
+          "price": "37,00 €",
           "note": ""
         }
       ]
@@ -4950,6 +4923,33 @@
       ]
     },
     {
+      "id": "cafe-loule-coffret-gourmand",
+      "roasterId": "cafe-loule",
+      "name": "Coffret gourmand",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": "Omni",
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0915/2066/3879/files/IMG_3074.heic?v=1795015809",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Café Loulé",
+          "url": "https://cafe-loule.fr/products/coffret-gourmand",
+          "price": "20,00 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
       "id": "cafe-nibi-mystique-arabica-peruvien",
       "roasterId": "cafe-nibi",
       "name": "Le Mystique - Arabica Péruvien",
@@ -5837,33 +5837,6 @@
           "url": "https://www.cafepiha.com/e-boutique/jos-papayo/",
           "price": "20,00 €",
           "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "cafe-piha-mandela-100g",
-      "roasterId": "cafe-piha",
-      "name": "Mandela (100g)",
-      "origin": null,
-      "originCountry": null,
-      "process": null,
-      "usage": null,
-      "variety": "Mandela",
-      "producer": "Granja la Esperanza, Rigoberto Herrera",
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Chocolat noir, Agrumes, Fruits noirs, Prune",
-      "desc": "Variété hybride créée par Café Granja La Esperanza, proposée en édition limitée avec des notes de chocolat noir, agrumes et fruits noirs.",
-      "imageUrl": "https://www.cafepiha.com/wp-content/uploads/2026/06/IM1-MANDELA-NATURE.jpg",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Café Piha",
-          "url": "https://www.cafepiha.com/e-boutique/mandela-100g/",
-          "price": "25,00 €",
-          "note": ""
         }
       ]
     },
@@ -7542,33 +7515,6 @@
       ]
     },
     {
-      "id": "cafes-bozec-cafes-bozec-colombie-huila",
-      "roasterId": "cafes-bozec",
-      "name": "Colombie – Huila",
-      "origin": "Colombie · Acevedo, Huila",
-      "originCountry": "Colombie",
-      "process": "Lavé",
-      "usage": "Filtre",
-      "variety": "Bourbon rosé",
-      "producer": null,
-      "score": null,
-      "acidity": null,
-      "body": "Crémeux",
-      "roast": null,
-      "flavors": "Fruité, Orangé, Miel, Floral",
-      "desc": "Un café colombien de spécialité aux notes fruitées, orangées et florales, caractérisé par une texture crémeuse et une douceur miellée. Importé à la voile et proposé en édition limitée.",
-      "imageUrl": "https://i0.wp.com/www.cafesbozec.fr/wp-content/uploads/2025/06/Colombie-Huila-3-1.png?fit=1063%2C1063&ssl=1",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Cafés Bozec",
-          "url": "https://www.cafesbozec.fr/produit/cafes-bozec-colombie-huila/",
-          "price": "14,00 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "cafes-bozec-cafes-bozec-salvador-cerro-el-aguila",
       "roasterId": "cafes-bozec",
       "name": "Salvador – Cerro El Aguila",
@@ -8129,8 +8075,8 @@
       "retailers": [
         {
           "site": "Cafés Gonéo",
-          "url": "https://shop.cafes-goneo.fr/nos-cafes/588-1391-samba-3760330053011.html",
-          "price": "33,00 €",
+          "url": "https://shop.cafes-goneo.fr/nos-cafes/588-1479-samba-3760330053011.html",
+          "price": "18,00 €",
           "note": ""
         }
       ]
@@ -9351,33 +9297,6 @@
       ]
     },
     {
-      "id": "cafes-muda-la-lucuma-cafe-perou",
-      "roasterId": "cafes-muda",
-      "name": "LA LUCUMA - PÉROU - NATURE",
-      "origin": "Pérou",
-      "originCountry": "Pérou",
-      "process": "Naturel",
-      "usage": "Omni",
-      "variety": null,
-      "producer": null,
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": null,
-      "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0551/0440/5667/files/Cafe-Perou-torrefaction-Omni-LaLucuma.jpg?v=1790350366",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Cafés Muda",
-          "url": "https://cafesmuda.fr/products/la-lucuma-cafe-perou",
-          "price": "Rupture de stock",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "cafes-muda-rushashi-rwanda-anaerobie-nature-bio",
       "roasterId": "cafes-muda",
       "name": "RUSHASHI - RWANDA - ANAÉROBIE NATURE - BIO",
@@ -9454,6 +9373,60 @@
           "site": "Cafés Muda",
           "url": "https://cafesmuda.fr/products/bella-vista-1",
           "price": "11,90 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "cafes-muda-nestor-lasso-sidra",
+      "roasterId": "cafes-muda",
+      "name": "NESTOR LASSO - SIDRA - COLOMBIE",
+      "origin": "Colombie",
+      "originCountry": "Colombie",
+      "process": null,
+      "usage": "Omni",
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0551/0440/5667/files/nestor-lasso-sidra-cafe-colombie-packaging-avant.jpg?v=1758269508",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Cafés Muda",
+          "url": "https://cafesmuda.fr/products/nestor-lasso-sidra",
+          "price": "18,90 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "cafes-muda-lalesa-ethiopie",
+      "roasterId": "cafes-muda",
+      "name": "LALESA - ÉTHIOPIE",
+      "origin": "Éthiopie",
+      "originCountry": "Éthiopie",
+      "process": null,
+      "usage": "Omni",
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0551/0440/5667/files/Lalesa-cafe-ethiopie-packaging-avant.jpg?v=1759926060",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Cafés Muda",
+          "url": "https://cafesmuda.fr/products/lalesa-ethiopie",
+          "price": "15,90 €",
           "note": "à partir de"
         }
       ]
@@ -10188,6 +10161,60 @@
       ]
     },
     {
+      "id": "cime-p563",
+      "roasterId": "cime",
+      "name": "Bourbon 120N Profil Filtre",
+      "origin": "El Salvador",
+      "originCountry": "El Salvador",
+      "process": null,
+      "usage": "Filtre",
+      "variety": "Bourbon Rouge",
+      "producer": "Finca El Salvador",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": "Cerise, Chocolat noir, Fruits rouges",
+      "desc": null,
+      "imageUrl": "https://www.cime-cafe.fr/pub/media/catalog/product/cache/a2212fa664cb1d1800b67d5b8d9c1408/r/e/red_bourbon_el_salvador_website.jpg",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Cime",
+          "url": "https://www.cime-cafe.fr/elsalvador_redbourbon_fes_filter_coffee_cime.html",
+          "price": "17,50 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "cime-p562",
+      "roasterId": "cime",
+      "name": "Siko- Profil Filtre",
+      "origin": "Éthiopie",
+      "originCountry": "Éthiopie",
+      "process": null,
+      "usage": "Filtre",
+      "variety": "Heirloom",
+      "producer": "Guji",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": "Floral · Pêche · Abricot",
+      "desc": null,
+      "imageUrl": "https://www.cime-cafe.fr/pub/media/catalog/product/cache/a2212fa664cb1d1800b67d5b8d9c1408/s/i/siko_webshot.jpg",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Cime",
+          "url": "https://www.cime-cafe.fr/siko_ethiopia_washed_filter_coffee_cime.html",
+          "price": "19,50 €",
+          "note": ""
+        }
+      ]
+    },
+    {
       "id": "clinton-hill-bresil-san-antonio-torrefaction-espresso",
       "roasterId": "clinton-hill",
       "name": "Brésil – San Antonio – Torréfaction espresso",
@@ -10506,7 +10533,7 @@
         {
           "site": "Colors Coffee & Roasters",
           "url": "https://colors.coffee/products/indonesie-barokah-anaerobie-honey",
-          "price": "14,50 €",
+          "price": "Rupture de stock",
           "note": "à partir de"
         }
       ]
@@ -11452,6 +11479,195 @@
           "site": "Coutume Café",
           "url": "https://coutumecafe.com/products/cafe-kenya-nyeri-2kg",
           "price": "65,41 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coutume-cafe-cafe-colombie-filadelfia-1kg",
+      "roasterId": "coutume-cafe",
+      "name": "Café Colombie Filadelfia 1kg",
+      "origin": "Colombie · Huila",
+      "originCountry": "Colombie",
+      "process": "Lavé",
+      "usage": null,
+      "variety": null,
+      "producer": "Filadelfia",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/FILADELFIA_-_1KG.png?v=1795017144",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-colombie-filadelfia-1kg",
+          "price": "54,90 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coutume-cafe-cafe-colombie-filadelfia-250g-copie",
+      "roasterId": "coutume-cafe",
+      "name": "Café Colombie Filadelfia 250g",
+      "origin": "Colombie · Acatenango",
+      "originCountry": "Colombie",
+      "process": "Lavé",
+      "usage": null,
+      "variety": null,
+      "producer": "Filadelfia",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/FILADELFIA_-_250G.png?v=1795017144",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-colombie-filadelfia-250g-copie",
+          "price": "17,90 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coutume-cafe-cafe-colombie-filadelfia",
+      "roasterId": "coutume-cafe",
+      "name": "Café Colombie Filadelfia 2kg",
+      "origin": "Colombie",
+      "originCountry": "Colombie",
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/FILADELFIA_-_2KG.png?v=1795017144",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-colombie-filadelfia",
+          "price": "65,41 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coutume-cafe-cafe-colombie-la-cristalina-1kg",
+      "roasterId": "coutume-cafe",
+      "name": "Café Colombie La Cristalina 1kg",
+      "origin": "Colombie · Huila",
+      "originCountry": "Colombie",
+      "process": "Naturel",
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/CRISTALINA_-_1KG.png?v=1795017144",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-colombie-la-cristalina-1kg",
+          "price": "68,90 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coutume-cafe-cafe-colombie-la-cristalina-250g",
+      "roasterId": "coutume-cafe",
+      "name": "Café Colombie La Cristalina 250g",
+      "origin": "Colombie · Huila",
+      "originCountry": "Colombie",
+      "process": "Naturel",
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/CRISTALINA_-_250G.png?v=1795017143",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-colombie-la-cristalina-250g",
+          "price": "21,90 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coutume-cafe-cafe-colombie-la-cristalina-2kg",
+      "roasterId": "coutume-cafe",
+      "name": "Café Colombie La Cristalina 2kg",
+      "origin": "Colombie",
+      "originCountry": "Colombie",
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/CRISTALINA_-_2KG.png?v=1795017143",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-colombie-la-cristalina-2kg",
+          "price": "73,85 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coutume-cafe-cafe-grand-cru-san-gabriel-150g",
+      "roasterId": "coutume-cafe",
+      "name": "Café Grand Cru San Gabriel - Colombie 150g",
+      "origin": "Colombie · Nariño",
+      "originCountry": "Colombie",
+      "process": "Lavé",
+      "usage": null,
+      "variety": null,
+      "producer": "Nariño",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/SANGABRIEL-GRANCCRU150G.png?v=1795102489",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-grand-cru-san-gabriel-150g",
+          "price": "18,00 €",
           "note": ""
         }
       ]
@@ -12560,6 +12776,60 @@
           "url": "https://dose.paris/products/carafe-scs-en-verre-600ml-kinto",
           "price": "18,90 €",
           "note": ""
+        }
+      ]
+    },
+    {
+      "id": "dose-coffret-noel-duo-espresso",
+      "roasterId": "dose",
+      "name": "Coffret de Noël - Duo pour espresso",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": "Omni",
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0902/5237/8379/files/dose-family-coffret-de-noel-duo-pour-espresso-2767289.jpg?v=1794858678",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Dose",
+          "url": "https://dose.paris/products/coffret-noel-duo-espresso",
+          "price": "24,90 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "dose-coffret-noel-duo-filtre",
+      "roasterId": "dose",
+      "name": "Coffret de Noël - Duo pour filtre",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": "Omni",
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0902/5237/8379/files/dose-paris-coffret-de-noel-duo-pour-filtre-2166218.jpg?v=1794858685",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Dose",
+          "url": "https://dose.paris/products/coffret-noel-duo-filtre",
+          "price": "29,90 €",
+          "note": "à partir de"
         }
       ]
     },
@@ -14400,33 +14670,6 @@
       ]
     },
     {
-      "id": "kaffa-torrefacteur-cafe-amkeni",
-      "roasterId": "kaffa-torrefacteur",
-      "name": "Café de Amkeni",
-      "origin": "Tanzanie · Tanzanie, Arusha",
-      "originCountry": "Tanzanie",
-      "process": "Lavé",
-      "usage": "Espresso, Filtre",
-      "variety": "Bourbons",
-      "producer": "Amkeni",
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Thé noir",
-      "desc": "Café tanzanien de la coopérative Amkeni, cultivé en altitude et traité par voie humide, présenté pour l'extraction en espresso avec des notes de thé noir.",
-      "imageUrl": "https://kaffa-roastery.com/wp-content/uploads/2025/02/Tanzanie-cafe-de-specialite-carre.jpg",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Kaffa Torréfacteur",
-          "url": "https://kaffa-roastery.com/produit/cafe-amkeni/",
-          "price": "8,80 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "kaffa-torrefacteur-kenya",
       "roasterId": "kaffa-torrefacteur",
       "name": "Café de Gloria Gummerus",
@@ -15345,33 +15588,6 @@
       ]
     },
     {
-      "id": "kb-coffee-roasters-nicaragua-supernatural-copie",
-      "roasterId": "kb-coffee-roasters",
-      "name": "Nicaragua - San José",
-      "origin": "Nicaragua · Las Manos, Dipilto",
-      "originCountry": "Nicaragua",
-      "process": "Naturel Semi-Carbonic maceration",
-      "usage": "Filtre",
-      "variety": "Caturra",
-      "producer": "Eudoro Guillém",
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Cerises, praliné, prunes, chocolat au lait",
-      "desc": "Un café nicaraguayen de la ferme San José, traité en macération semi-carbonique, issu de la deuxième génération d'une famille attachée à la préservation de ses traditions tout en innovant sur les techniques de fermentation.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/1591/2665/files/Nicaragua-SanJose-Naturel-KBCoffeeRoasters-torrefactioncafeParis-BackinBlackcafe-cafedespecialite-France-MontmartrePigalleBastilleParis-cafe75011-cafe75009.png?v=1787820475",
-      "available": true,
-      "retailers": [
-        {
-          "site": "KB Coffee Roasters",
-          "url": "https://kbcoffeeroasters.com/products/nicaragua-supernatural-copie",
-          "price": "18,00 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "kb-coffee-roasters-colombie-el-diviso-ombligon-decafeine",
       "roasterId": "kb-coffee-roasters",
       "name": "Colombie - El Diviso Ombligon ! DÉCAFÉINÉ !! Filtre & Espresso",
@@ -15642,33 +15858,6 @@
       ]
     },
     {
-      "id": "kb-coffee-roasters-ethiopie-almaz-assefa-jabo",
-      "roasterId": "kb-coffee-roasters",
-      "name": "Ethiopie - Almaz Assefa Jabo",
-      "origin": "Éthiopie · Worka Chelbesa, Yirgacheffe",
-      "originCountry": "Éthiopie",
-      "process": "Naturel Anaerobic",
-      "usage": "Filtre",
-      "variety": "JARC et Heirloom",
-      "producer": null,
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Framboises, abricots, jasmin, agrumes, originaire de Chelbesa Kebele, État régional des nations, nationalités, peuples du Sud – SNNP), en Éthiopie",
-      "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/1591/2665/files/Ethiopia-AlmazAssefaJabo-NaturalAnaerobic-KBCoffeeRoasters-torrefactioncafeParis-BackinBlackcafe-cafedespecialite-France-MontmartrePigalleBastilleParis-cafe75011-cafe75009.png?v=1794561280",
-      "available": true,
-      "retailers": [
-        {
-          "site": "KB Coffee Roasters",
-          "url": "https://kbcoffeeroasters.com/products/ethiopie-almaz-assefa-jabo",
-          "price": "18,00 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "kb-coffee-roasters-colombie-el-diviso-sidra",
       "roasterId": "kb-coffee-roasters",
       "name": "Colombie - El Diviso Sidra",
@@ -15718,6 +15907,87 @@
           "site": "KB Coffee Roasters",
           "url": "https://kbcoffeeroasters.com/products/indonesie-terry-anaerobic",
           "price": "20,00 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "kb-coffee-roasters-colombie-el-diviso-yellow-papayo",
+      "roasterId": "kb-coffee-roasters",
+      "name": "Colombie - El Diviso Yellow Papayo",
+      "origin": "Colombie · Pitalito - Huila",
+      "originCountry": "Colombie",
+      "process": "Naturel Anaerobic Thermal Shock",
+      "usage": "Filtre",
+      "variety": "Yellow papayo",
+      "producer": "Nestor Lasso",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": "Cassis, bonbon cerise, fraises",
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1591/2665/files/Colombie-NestorLasso-ElDiviso-Papayo-NaturalAnaerobicThermalShock-KBCoffeeRoasters-torrefactioncafeParis-BackinBlackcafe-cafedespecialite-France-MontmartrePigalleBastilleParis-cafe750.jpg?v=1744811570",
+      "available": true,
+      "retailers": [
+        {
+          "site": "KB Coffee Roasters",
+          "url": "https://kbcoffeeroasters.com/products/colombie-el-diviso-yellow-papayo",
+          "price": "28,00 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "kb-coffee-roasters-colombie-el-placer-gesha",
+      "roasterId": "kb-coffee-roasters",
+      "name": "Colombie - El Placer Gesha White Honey",
+      "origin": "Colombie · El Eje Cafetero - Quindio",
+      "originCountry": "Colombie",
+      "process": "Honey",
+      "usage": "Filtre",
+      "variety": "Gesha",
+      "producer": "Sebastian Ramirez",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": "jasmin, mirabelle, citron vert, agrumes",
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1591/2665/files/Placer_White_Honey.jpg?v=1776191027",
+      "available": true,
+      "retailers": [
+        {
+          "site": "KB Coffee Roasters",
+          "url": "https://kbcoffeeroasters.com/products/colombie-el-placer-gesha",
+          "price": "Rupture de stock",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "kb-coffee-roasters-ethiopie-chelchele",
+      "roasterId": "kb-coffee-roasters",
+      "name": "Ethiopie - Chelchele",
+      "origin": "Éthiopie · Gedeb, Chelchele, Yirgacheffe",
+      "originCountry": "Éthiopie",
+      "process": "Naturel Wine process",
+      "usage": "Filtre",
+      "variety": "JARC et Heirloom",
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": "Framboises, mangue, jasmin, agrumes",
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1591/2665/files/Ethiopia-Chelchele-Washed-KBCoffeeRoasters-torrefactioncafeParis-BackinBlackcafe-cafedespecialite-France-MontmartrePigalleBastilleParis-cafe75011-cafe75009.png?v=1794569317",
+      "available": true,
+      "retailers": [
+        {
+          "site": "KB Coffee Roasters",
+          "url": "https://kbcoffeeroasters.com/products/ethiopie-chelchele",
+          "price": "18,00 €",
           "note": "à partir de"
         }
       ]
@@ -15879,33 +16149,6 @@
         {
           "site": "Kultivar",
           "url": "https://www.kultivarcafe.fr/nos-cafes/kenya-ichuga-lave/",
-          "price": "13,50 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "l-alchimiste-laleona",
-      "roasterId": "l-alchimiste",
-      "name": "La Leona",
-      "origin": null,
-      "originCountry": null,
-      "process": null,
-      "usage": null,
-      "variety": "Caturra",
-      "producer": null,
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": null,
-      "desc": null,
-      "imageUrl": "https://www.alchimiste-cafes.com/wp-content/uploads/2021/03/leona.png",
-      "available": true,
-      "retailers": [
-        {
-          "site": "L'Alchimiste",
-          "url": "https://www.alchimiste-cafes.com/produit/laleona/",
           "price": "13,50 €",
           "note": "à partir de"
         }
@@ -16284,7 +16527,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/mariposa-java",
-          "price": "23,55 €",
+          "price": "23,40 €",
           "note": ""
         }
       ]
@@ -16311,7 +16554,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/gedeo-naturel",
-          "price": "21,30 €",
+          "price": "21,17 €",
           "note": "à partir de"
         }
       ]
@@ -16338,7 +16581,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/mariposa-cristal-coffee-globe",
-          "price": "33,69 €",
+          "price": "33,48 €",
           "note": ""
         }
       ]
@@ -16365,7 +16608,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/chichogallo",
-          "price": "28,06 €",
+          "price": "27,88 €",
           "note": ""
         }
       ]
@@ -16392,7 +16635,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/assortiment-grands-crus-chocolates",
-          "price": "57,46 €",
+          "price": "57,11 €",
           "note": ""
         }
       ]
@@ -16419,7 +16662,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/zelaya",
-          "price": "19,61 €",
+          "price": "19,49 €",
           "note": "à partir de"
         }
       ]
@@ -16446,7 +16689,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/fhlor-1",
-          "price": "19,61 €",
+          "price": "19,49 €",
           "note": "à partir de"
         }
       ]
@@ -16473,7 +16716,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/mariposa-isabelina",
-          "price": "22,42 €",
+          "price": "22,29 €",
           "note": "à partir de"
         }
       ]
@@ -16500,7 +16743,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/autour-du-volcan-1",
-          "price": "39,32 €",
+          "price": "39,08 €",
           "note": ""
         }
       ]
@@ -16527,7 +16770,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/mariposa-atlas-coffee-globe",
-          "price": "29,18 €",
+          "price": "29,00 €",
           "note": ""
         }
       ]
@@ -16554,7 +16797,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/chakra-do-dago",
-          "price": "20,17 €",
+          "price": "20,05 €",
           "note": "à partir de"
         }
       ]
@@ -16581,7 +16824,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/assortiment-degustation-decouverte",
-          "price": "109,61 €",
+          "price": "108,94 €",
           "note": ""
         }
       ]
@@ -16608,7 +16851,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/kit-decouverte-offre-de-lancement-reniala",
-          "price": "115,15 €",
+          "price": "114,45 €",
           "note": ""
         }
       ]
@@ -16635,7 +16878,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/flhor-en-dosettes-reniala-by-larbre-a-cafe",
-          "price": "12,84 €",
+          "price": "12,77 €",
           "note": "à partir de"
         }
       ]
@@ -16662,7 +16905,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/amarillo-en-dosettes-reniala-by-larbre-a-cafe",
-          "price": "21,63 €",
+          "price": "21,50 €",
           "note": "à partir de"
         }
       ]
@@ -16689,7 +16932,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/gera-en-dosettes-reniala-by-larbre-a-cafe",
-          "price": "12,84 €",
+          "price": "12,77 €",
           "note": "à partir de"
         }
       ]
@@ -16716,7 +16959,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/origine-en-dosettes-reniala-by-larbre-a-cafe",
-          "price": "11,49 €",
+          "price": "11,42 €",
           "note": "à partir de"
         }
       ]
@@ -16743,35 +16986,8 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/gramo-de-oro-en-dosettes-reniala-by-larbre-a-cafe",
-          "price": "13,52 €",
+          "price": "13,44 €",
           "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "l-arbre-a-cafe-bourbon-pointu-grand-cru",
-      "roasterId": "l-arbre-a-cafe",
-      "name": "Bourbon Pointu de la Réunion",
-      "origin": "La Réunion · les Hauts du Tampon",
-      "originCountry": "La Réunion",
-      "process": "Sur lit",
-      "usage": "Omni",
-      "variety": "Arabica",
-      "producer": "Nadia et Patrice de Berge",
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Cerise, Framboise, Abricot, Vanille",
-      "desc": "Ce Bourbon Pointu réunionnais, ressuscité après sa disparition, offre un profil aromatique dominé par les fruits rouges avec des notes de cerise, framboise et abricot. C'est une variété peu caféinée réputée pour sa finesse et sa complexité.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0435/0201/0530/files/bourbon-pointu-larbre-a-cafe-cafe-1890997.webp?v=1773916989",
-      "available": true,
-      "retailers": [
-        {
-          "site": "L'Arbre à Café",
-          "url": "https://larbreacafe.com/products/bourbon-pointu-grand-cru",
-          "price": "Rupture de stock",
-          "note": ""
         }
       ]
     },
@@ -16797,7 +17013,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/canopee-en-capsule",
-          "price": "20,17 €",
+          "price": "20,05 €",
           "note": "à partir de"
         }
       ]
@@ -16824,7 +17040,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/origine-en-capsule",
-          "price": "20,17 €",
+          "price": "20,05 €",
           "note": "à partir de"
         }
       ]
@@ -16851,7 +17067,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/saqulew",
-          "price": "20,17 €",
+          "price": "20,05 €",
           "note": "à partir de"
         }
       ]
@@ -16878,7 +17094,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/blue-mariposa-1",
-          "price": "21,30 €",
+          "price": "21,17 €",
           "note": "à partir de"
         }
       ]
@@ -16905,35 +17121,8 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/timana",
-          "price": "21,30 €",
+          "price": "21,17 €",
           "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "l-arbre-a-cafe-coffret-metamorphose",
-      "roasterId": "l-arbre-a-cafe",
-      "name": "Coffret Métamorphose",
-      "origin": "Pérou · Oxapampa",
-      "originCountry": "Pérou",
-      "process": "Fermentations inédites en Coffee Globe ou en Cuves Ovoïdes",
-      "usage": "Espresso",
-      "variety": "Arabica",
-      "producer": "Hippolyte Courty",
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": null,
-      "desc": "Coffret composé de trois cafés single-origin provenant de la propre ferme du torréfacteur au Pérou, cultivés selon des pratiques biologiques et biodynamiques, avec des fermentations innovantes.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0435/0201/0530/files/coffret-metamorphose-larbre-a-cafe-cafe-5284250.png?v=1763808116",
-      "available": true,
-      "retailers": [
-        {
-          "site": "L'Arbre à Café",
-          "url": "https://larbreacafe.com/products/coffret-metamorphose",
-          "price": "95,77 €",
-          "note": ""
         }
       ]
     },
@@ -16959,7 +17148,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/au-coeur-de-la-foret-1",
-          "price": "28,06 €",
+          "price": "27,88 €",
           "note": ""
         }
       ]
@@ -16986,7 +17175,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/source",
-          "price": "17,92 €",
+          "price": "17,81 €",
           "note": "à partir de"
         }
       ]
@@ -17013,7 +17202,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/nouvel-assemblage-canopee",
-          "price": "16,79 €",
+          "price": "16,69 €",
           "note": "à partir de"
         }
       ]
@@ -17040,7 +17229,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/saio",
-          "price": "21,30 €",
+          "price": "21,17 €",
           "note": "à partir de"
         }
       ]
@@ -17067,7 +17256,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/assortiment-initiation",
-          "price": "48,90 €",
+          "price": "48,60 €",
           "note": ""
         }
       ]
@@ -17094,7 +17283,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/nouvel-assemblage-origine",
-          "price": "16,79 €",
+          "price": "16,69 €",
           "note": "à partir de"
         }
       ]
@@ -17121,7 +17310,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/decafeine",
-          "price": "19,04 €",
+          "price": "18,93 €",
           "note": "à partir de"
         }
       ]
@@ -17148,7 +17337,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/mariposa-monarca-coffee-globe",
-          "price": "25,80 €",
+          "price": "25,64 €",
           "note": ""
         }
       ]
@@ -17175,7 +17364,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/reserve-agua-coffee-globe",
-          "price": "56,22 €",
+          "price": "55,88 €",
           "note": ""
         }
       ]
@@ -17202,7 +17391,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/echo",
-          "price": "56,22 €",
+          "price": "55,88 €",
           "note": ""
         }
       ]
@@ -17229,7 +17418,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/radiance",
-          "price": "59,60 €",
+          "price": "59,24 €",
           "note": ""
         }
       ]
@@ -17260,7 +17449,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/assortiment-coffee-globe",
-          "price": "84,25 €",
+          "price": "83,73 €",
           "note": ""
         }
       ]
@@ -17287,7 +17476,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/globe",
-          "price": "33,69 €",
+          "price": "33,48 €",
           "note": ""
         }
       ]
@@ -17314,7 +17503,7 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/montagne-sacree",
-          "price": "21,30 €",
+          "price": "21,17 €",
           "note": "à partir de"
         }
       ]
@@ -17341,7 +17530,142 @@
         {
           "site": "L'Arbre à Café",
           "url": "https://larbreacafe.com/products/sfera-coffee-globe",
-          "price": "61,86 €",
+          "price": "61,48 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "l-arbre-a-cafe-coffret-quintessence-2026",
+      "roasterId": "l-arbre-a-cafe",
+      "name": "Coffret Quintessence",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0435/0201/0530/files/coffret-quintessence-larbre-a-cafe-cafe-6816171.jpg?v=1795049352",
+      "available": true,
+      "retailers": [
+        {
+          "site": "L'Arbre à Café",
+          "url": "https://larbreacafe.com/products/coffret-quintessence-2026",
+          "price": "151,18 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "l-arbre-a-cafe-coffret-metamorphose-2026",
+      "roasterId": "l-arbre-a-cafe",
+      "name": "Coffret Métamorphose",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0435/0201/0530/files/coffret-metamorphose-larbre-a-cafe-cafe-6812311.jpg?v=1795049352",
+      "available": true,
+      "retailers": [
+        {
+          "site": "L'Arbre à Café",
+          "url": "https://larbreacafe.com/products/coffret-metamorphose-2026",
+          "price": "100,79 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "l-arbre-a-cafe-coffret-eveil-2026",
+      "roasterId": "l-arbre-a-cafe",
+      "name": "Coffret Éveil",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0435/0201/0530/files/coffret-eveil-larbre-a-cafe-cafe-8297236.jpg?v=1795049352",
+      "available": true,
+      "retailers": [
+        {
+          "site": "L'Arbre à Café",
+          "url": "https://larbreacafe.com/products/coffret-eveil-2026",
+          "price": "78,39 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "l-arbre-a-cafe-coffret-illumination-2026",
+      "roasterId": "l-arbre-a-cafe",
+      "name": "Coffret Illumination",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0435/0201/0530/files/coffret-illumination-larbre-a-cafe-cafe-9296909.jpg?v=1795049352",
+      "available": true,
+      "retailers": [
+        {
+          "site": "L'Arbre à Café",
+          "url": "https://larbreacafe.com/products/coffret-illumination-2026",
+          "price": "55,99 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "l-arbre-a-cafe-coffret-gourmandise-2026",
+      "roasterId": "l-arbre-a-cafe",
+      "name": "Coffret Gourmandise",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0435/0201/0530/files/coffret-gourmandise-larbre-a-cafe-cafe-5323345.jpg?v=1795049352",
+      "available": true,
+      "retailers": [
+        {
+          "site": "L'Arbre à Café",
+          "url": "https://larbreacafe.com/products/coffret-gourmandise-2026",
+          "price": "50,39 €",
           "note": ""
         }
       ]
@@ -17359,7 +17683,7 @@
       "score": null,
       "acidity": null,
       "body": null,
-      "roast": null,
+      "roast": "Moyenne",
       "flavors": "vanille, chocolat noir, caramel, fruits rouges",
       "desc": "Café mexicain fruité d'origine Majomut, certifié biologique et équitable, avec des notes de vanille, chocolat noir, caramel et fruits rouges.",
       "imageUrl": "https://www.lilotcafes.fr/wp-content/uploads/2026/02/LIlot-Cafes-Mexique-Majomut-indiens-bio-equitable.png",
@@ -17590,33 +17914,6 @@
       ]
     },
     {
-      "id": "l-ilot-cafes-cafe-pure-origine-honduras-capucas",
-      "roasterId": "l-ilot-cafes",
-      "name": "Café pure origine Honduras – Capucas",
-      "origin": "Honduras · Capucas",
-      "originCountry": "Honduras",
-      "process": "Lavé",
-      "usage": null,
-      "variety": "Bourbon rouge, Catuaï, Lempira",
-      "producer": null,
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": "Léger",
-      "flavors": "Cacao, Fruits secs",
-      "desc": "Café biologique et équitable d'Honduras présentant un profil sucré et fruité avec des notes de cacao et fruits secs.",
-      "imageUrl": "https://www.lilotcafes.fr/wp-content/uploads/2022/12/LIlot-Cafes-Honduras-bio-equitable-cooperative-amerique-latine-specialite.png",
-      "available": true,
-      "retailers": [
-        {
-          "site": "L'Îlot Cafés",
-          "url": "https://www.lilotcafes.fr/produit/cafe-pure-origine-honduras-capucas/",
-          "price": "9,00 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "l-ilot-cafes-cafe-pure-origine-guatemala-kitche",
       "roasterId": "l-ilot-cafes",
       "name": "Café pure origine Guatemala – Kitché",
@@ -17694,6 +17991,33 @@
           "url": "https://www.lilotcafes.fr/produit/cafe-micro-lot-pure-origine-honduras-bourbon-jaune/",
           "price": "14,00 €",
           "note": ""
+        }
+      ]
+    },
+    {
+      "id": "l-ilot-cafes-cafe-pure-origine-honduras-marcala",
+      "roasterId": "l-ilot-cafes",
+      "name": "Café pure origine Honduras – Marcala",
+      "origin": "Honduras",
+      "originCountry": "Honduras",
+      "process": "Lavé",
+      "usage": null,
+      "variety": "Bourbon rouge, Caturra, Lempira, Obata",
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": "Moyenne",
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://www.lilotcafes.fr/wp-content/uploads/2022/12/LIlot-Cafes-Honduras-bio-equitable-cooperative-amerique-latine-specialite.png",
+      "available": true,
+      "retailers": [
+        {
+          "site": "L'Îlot Cafés",
+          "url": "https://www.lilotcafes.fr/produit/cafe-pure-origine-honduras-marcala/",
+          "price": "9,00 €",
+          "note": "à partir de"
         }
       ]
     },
@@ -18238,6 +18562,33 @@
       ]
     },
     {
+      "id": "la-brulerie-des-filatiers-p614",
+      "roasterId": "la-brulerie-des-filatiers",
+      "name": "Grand Yunnan (Bio)",
+      "origin": null,
+      "originCountry": null,
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": "Ce texte concerne un thé noir du Yunnan et non un café. Les informations demandées ne s'appliquent pas à ce produit.",
+      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/614/image_512/Grand%20Yunnan%20%28Bio%29%20?unique=2ce1529",
+      "available": true,
+      "retailers": [
+        {
+          "site": "La Brûlerie des Filatiers",
+          "url": "https://labruleriedesfilatiers.fr/shop/grand-yunnan-bio-614",
+          "price": "12,23 €",
+          "note": ""
+        }
+      ]
+    },
+    {
       "id": "la-brulerie-des-filatiers-p1927",
       "roasterId": "la-brulerie-des-filatiers",
       "name": "BRÉSIL - Sergio Reis - Coimbra",
@@ -18442,7 +18793,7 @@
       "roast": null,
       "flavors": "Thé noir, Bergamote, Abricot, Chocolat noir, Canne à sucre",
       "desc": "Un café éthiopien de la région du Guji, cultivé à haute altitude sur la ferme Gerba Dogo selon des méthodes biologiques. Il offre un profil aromatique complexe mêlant notes de thé noir, bergamote et fruits secs, avec une finale chocolatée.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/Gerbadogoomni250g.png?v=1788445363",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/gerba-dogo-medium-sachet-ico-torrefaction.jpg?v=1794956083",
       "available": true,
       "retailers": [
         {
@@ -18469,7 +18820,7 @@
       "roast": "Foncée",
       "flavors": "Chocolat noir, fruits secs",
       "desc": "Blend 100% arabica bio combinant des cafés du Rwanda et du Honduras, torréfié foncé pour l'espresso. Équilibré et gourmand, il déploie des notes de chocolat noir et de fruits secs avec une bonne consistance.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/EB1KG.png?v=1773241975",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/espresso-blend-sachet-ico-torrefaction.jpg?v=1794956083",
       "available": true,
       "retailers": [
         {
@@ -18496,7 +18847,7 @@
       "roast": "Foncée",
       "flavors": "Cacao, fruits à coque",
       "desc": "Un café rwandais 100 % Arabica bio torréfié très foncé qui développe un profil intense aux notes de cacao et de fruits secs, avec un corps puissant et une amertume affirmée.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/dark-sip-250g-etiquette.png?v=1791388546",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/the-dark-sip-sachet-ico-torrefaction.jpg?v=1794956083",
       "available": true,
       "retailers": [
         {
@@ -18523,7 +18874,7 @@
       "roast": null,
       "flavors": "Chocolat au lait, Cerise noire",
       "desc": "Assemblage bio équilibré associant des cafés lavés du Honduras à des lots naturels d'Éthiopie, offrant une tasse ronde aux notes de chocolat et cerise noire.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/house-blend-250g-etiquette.png?v=1791388540",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/house-blend-sachet-ico-torrefaction.jpg?v=1794956083",
       "available": true,
       "retailers": [
         {
@@ -18550,7 +18901,7 @@
       "roast": null,
       "flavors": "Caramel, Chocolat, Malt, Noix, Noisette",
       "desc": "Café décaféiné biologique péruvien de la région de Junin, traité à l'eau selon le procédé Swiss Water, offrant un profil gourmand et équilibré avec des notes de caramel, chocolat et fruits secs.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/DK_250g.png?v=1773179335",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/le-bon-deca-sachet-ico-torrefaction.jpg?v=1794956083",
       "available": true,
       "retailers": [
         {
@@ -18577,7 +18928,7 @@
       "roast": null,
       "flavors": null,
       "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/LaPradera250g.png?v=1790879843",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/la-pradera-sachet-ico-torrefaction.jpg?v=1794956083",
       "available": true,
       "retailers": [
         {
@@ -18666,6 +19017,60 @@
           "url": "https://latorref.com/products/coffret-gerba-dogo-deux-torrefactions",
           "price": "35,90 €",
           "note": ""
+        }
+      ]
+    },
+    {
+      "id": "la-torref-ico-christmas-blend-2026-indonesie-et-nicaragua",
+      "roasterId": "la-torref-ico",
+      "name": "Christmas Blend 2026, Indonésie et Nicaragua",
+      "origin": "Indonésie",
+      "originCountry": "Indonésie",
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": "Fahman Yoga (Indonésie) ; Olman Valladarez (Nicaragua)",
+      "score": 86,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/christmas-blend-sachet-ico-torrefaction.jpg?v=1794956083",
+      "available": true,
+      "retailers": [
+        {
+          "site": "La Torref' / Icö",
+          "url": "https://latorref.com/products/christmas-blend-2026-indonesie-et-nicaragua",
+          "price": "12,90 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "la-torref-ico-brasa-bresil",
+      "roasterId": "la-torref-ico",
+      "name": "Brasa, Brésil",
+      "origin": "Brésil",
+      "originCountry": "Brésil",
+      "process": null,
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": 82,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0829/4229/6410/files/brasa-sachet-ico-torrefaction.jpg?v=1794956083",
+      "available": true,
+      "retailers": [
+        {
+          "site": "La Torref' / Icö",
+          "url": "https://latorref.com/products/brasa-bresil",
+          "price": "7,12 €",
+          "note": "à partir de"
         }
       ]
     },
@@ -18800,33 +19205,6 @@
           "site": "Laplaine Torréfacteur",
           "url": "https://laplaine.fr/products/city-blend",
           "price": "10,50 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "le-cafe-qui-fume-cafe-du-salvador",
-      "roasterId": "le-cafe-qui-fume",
-      "name": "Café du Salvador",
-      "origin": "Salvador",
-      "originCountry": "Salvador",
-      "process": null,
-      "usage": "Omni",
-      "variety": null,
-      "producer": null,
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "chocolat au lait, cerise",
-      "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0052/0562/2833/files/Salvador_15b8173c-aaa9-4e0d-aa46-fd29ce1c77d5.png?v=1686735707",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Le Café qui Fume",
-          "url": "https://lecafequifume.com/products/cafe-du-salvador",
-          "price": "16,20 €",
           "note": "à partir de"
         }
       ]
@@ -19372,33 +19750,6 @@
       ]
     },
     {
-      "id": "lomi-caf-de-colombie-smesure-eklo",
-      "roasterId": "lomi",
-      "name": "Café s/mesure Colombie - Eklo",
-      "origin": "Colombie",
-      "originCountry": "Colombie",
-      "process": null,
-      "usage": null,
-      "variety": null,
-      "producer": null,
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": null,
-      "desc": null,
-      "imageUrl": "https://cdn.swell.store/lomi/66058b2b744d650012b528c5/b8b98edfb2fe575457dffeb00d7bd9d6/Cauca-Inza-2kg%20(1).jpg",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Lomi",
-          "url": "https://lomi.cafe/products/caf-de-colombie-smesure-eklo",
-          "price": "6,23 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "lomi-caf-du-prou-s-mesure-cesar-y-georgette",
       "roasterId": "lomi",
       "name": "Café du Pérou s/mesure - Cesar y Georgette",
@@ -19422,33 +19773,6 @@
           "url": "https://lomi.cafe/products/caf-du-prou-s-mesure-cesar-y-georgette",
           "price": "Rupture de stock",
           "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "lomi-assemblage-s-mesure-french-kiss-eklo",
-      "roasterId": "lomi",
-      "name": "Assemblage s/mesure French Kiss - Eklo ",
-      "origin": null,
-      "originCountry": null,
-      "process": null,
-      "usage": "Espresso",
-      "variety": null,
-      "producer": null,
-      "score": null,
-      "acidity": "Faible",
-      "body": "Rond",
-      "roast": null,
-      "flavors": "Constant - Convivial",
-      "desc": "Un assemblage créé pour l'espresso, caractérisé par sa rondeur et sa douceur, avec une acidité faible et une finale sucrée.",
-      "imageUrl": "https://cdn.swell.store/lomi/66058b71cafab60012455899/569197d9e8b870fd07c5649bf7ad3f5a/Ecklo-2kg.jpg",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Lomi",
-          "url": "https://lomi.cafe/products/assemblage-s-mesure-french-kiss-eklo",
-          "price": "Rupture de stock",
-          "note": ""
         }
       ]
     },
@@ -20128,33 +20452,6 @@
       ]
     },
     {
-      "id": "loutsa-cafe-bresil-peaberry",
-      "roasterId": "loutsa",
-      "name": "CAFÉ BRÉSIL PEABERRY",
-      "origin": "Brésil · Mogiana, 1100m d'altitude",
-      "originCountry": "Brésil",
-      "process": "Naturel",
-      "usage": "Omni",
-      "variety": "Caracoli",
-      "producer": "COCAPEC",
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Pomme verte, Noisettes torréfiées, Miel, Amande, Chocolat au lait",
-      "desc": "Café de spécialité brésilien composé exclusivement de grains caracoli, cultivé en altitude, offrant une tasse aux qualités crémeuses avec des notes fruitées et de noisettes.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-bresil-peaberry-8476072.jpg?v=1775608107",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Loutsa",
-          "url": "https://loutsa.fr/products/cafe-bresil-peaberry",
-          "price": "14,80 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
       "id": "loutsa-coffret-gourmand",
       "roasterId": "loutsa",
       "name": "COFFRET GOURMAND",
@@ -20668,6 +20965,33 @@
       ]
     },
     {
+      "id": "loutsa-cafe-kenya-kiriga",
+      "roasterId": "loutsa",
+      "name": "CAFÉ KENYA KIRIGA",
+      "origin": "Kenya",
+      "originCountry": "Kenya",
+      "process": null,
+      "usage": "Omni",
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-kenya-kiriga-6143825.png?v=1787788461",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Loutsa",
+          "url": "https://loutsa.fr/products/cafe-kenya-kiriga",
+          "price": "16,60 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
       "id": "moka-maritza-nicaragua",
       "roasterId": "moka",
       "name": "Maritza – Nicaragua",
@@ -21121,7 +21445,7 @@
         {
           "site": "MÖKA",
           "url": "https://www.brulerie-moka.com/produit/decaf-colombie/",
-          "price": "11,00 €",
+          "price": "Rupture de stock",
           "note": "à partir de"
         }
       ]
@@ -22417,7 +22741,7 @@
         {
           "site": "MÖKA",
           "url": "https://www.brulerie-moka.com/produit/amoruso-panama/",
-          "price": "16,00 €",
+          "price": "Rupture de stock",
           "note": "à partir de"
         }
       ]
@@ -22445,6 +22769,33 @@
           "site": "MÖKA",
           "url": "https://www.brulerie-moka.com/produit/tsegay-ethiopie/",
           "price": "11,00 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "moka-maximinos-nicaragua",
+      "roasterId": "moka",
+      "name": "Maximino’s – Nicaragua",
+      "origin": "Nicaragua",
+      "originCountry": "Nicaragua",
+      "process": "Naturel",
+      "usage": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://www.brulerie-moka.com/wp-content/uploads/2026/11/maximinos-nicaragua.webp",
+      "available": true,
+      "retailers": [
+        {
+          "site": "MÖKA",
+          "url": "https://www.brulerie-moka.com/produit/maximinos-nicaragua/",
+          "price": "16,00 €",
           "note": "à partir de"
         }
       ]
@@ -23147,7 +23498,7 @@
           "site": "Mokxa",
           "url": "https://cafemokxa.com/products/cafe-de-poche",
           "price": "2,00 €",
-          "note": "à partir de"
+          "note": ""
         }
       ]
     },
@@ -23343,7 +23694,7 @@
     {
       "id": "mokxa-rio-brilhante-cafe-du-bresil",
       "roasterId": "mokxa",
-      "name": "Rio Brilhante - Café du Brésil",
+      "name": "Sitio Da Torre - Café du Brésil",
       "origin": "Brésil · Cerrado Mineiro",
       "originCountry": "Brésil",
       "process": null,
@@ -23356,40 +23707,13 @@
       "roast": null,
       "flavors": null,
       "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/BresilRioBrilhante03.jpg?v=1791796755",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/JulienSitio01.jpg?v=1794907881",
       "available": true,
       "retailers": [
         {
           "site": "Mokxa",
           "url": "https://cafemokxa.com/products/rio-brilhante-cafe-du-bresil",
           "price": "8,00 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "mokxa-hoang-hong-vietnam",
-      "roasterId": "mokxa",
-      "name": "Hoàng Hôn - Café de Vietnam",
-      "origin": "Vietnam · Đung K’No, Lac Duong",
-      "originCountry": "Vietnam",
-      "process": null,
-      "usage": "Omni",
-      "variety": "Blend de variétés",
-      "producer": "Coopérative New Gikaru",
-      "score": 87,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": null,
-      "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/HoangHonMokxa03.jpg?v=1791193269",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Mokxa",
-          "url": "https://cafemokxa.com/products/hoang-hong-vietnam",
-          "price": "19,00 €",
           "note": "à partir de"
         }
       ]
@@ -23417,33 +23741,6 @@
           "site": "Mokxa",
           "url": "https://cafemokxa.com/products/losvolcanes-guatemala-bio",
           "price": "9,00 €",
-          "note": "à partir de"
-        }
-      ]
-    },
-    {
-      "id": "mokxa-chelbesa-cafe-ethiopie",
-      "roasterId": "mokxa",
-      "name": "Chelbesa - Café d'Éthiopie",
-      "origin": "Éthiopie · Chelbesa, Gedeb",
-      "originCountry": "Éthiopie",
-      "process": null,
-      "usage": "Omni",
-      "variety": "Dega, welisho",
-      "producer": "Rassemblement de petits caféiculteurs",
-      "score": 87,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": null,
-      "desc": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/DJI_0192.jpg?v=1790607261",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Mokxa",
-          "url": "https://cafemokxa.com/products/chelbesa-cafe-ethiopie",
-          "price": "14,00 €",
           "note": "à partir de"
         }
       ]
@@ -23498,6 +23795,33 @@
           "site": "Mokxa",
           "url": "https://cafemokxa.com/products/nueva-segovia-cafe-du-nicaragua",
           "price": "12,00 €",
+          "note": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "mokxa-gerba-dogo-cafe-dethiopie-bio",
+      "roasterId": "mokxa",
+      "name": "Gerba Dogo - Café d'Éthiopie BIO",
+      "origin": "Éthiopie · Bule Hora, Guji",
+      "originCountry": "Éthiopie",
+      "process": null,
+      "usage": "Omni",
+      "variety": "Heirloom",
+      "producer": "Shonora Coffee",
+      "score": 86.5,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/GerbaDogoBio03.jpg?v=1794827079",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Mokxa",
+          "url": "https://cafemokxa.com/products/gerba-dogo-cafe-dethiopie-bio",
+          "price": "14,00 €",
           "note": "à partir de"
         }
       ]
@@ -24280,7 +24604,7 @@
         {
           "site": "Montista",
           "url": "https://montista.com/boutique/accessoire-cafe/coffrets-et-kits/calendrier-avent-cafe-de-specialite/",
-          "price": "80,00 €",
+          "price": "90,00 €",
           "note": ""
         }
       ]
@@ -25117,7 +25441,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-morgan-estate-terroir/",
-          "price": "Rupture de stock",
+          "price": "50,00 €",
           "note": ""
         }
       ]
@@ -25144,7 +25468,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-finca-deborah-umbra/",
-          "price": "60,00 €",
+          "price": "Rupture de stock",
           "note": ""
         }
       ]
@@ -25171,7 +25495,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-mi-finquita-chibor-lot-126/",
-          "price": "Rupture de stock",
+          "price": "70,00 €",
           "note": ""
         }
       ]
@@ -25198,7 +25522,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-auromar-firestone-2026/",
-          "price": "Rupture de stock",
+          "price": "42,00 €",
           "note": ""
         }
       ]
@@ -25225,7 +25549,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-auromar-catalina/",
-          "price": "42,00 €",
+          "price": "Rupture de stock",
           "note": ""
         }
       ]
@@ -25387,7 +25711,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-mi-finquita-chibor-lot-123/",
-          "price": "70,00 €",
+          "price": "Rupture de stock",
           "note": ""
         }
       ]
@@ -25414,7 +25738,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-elida-estate-falda-natural-crd/",
-          "price": "55,00 €",
+          "price": "Rupture de stock",
           "note": ""
         }
       ]
@@ -25522,7 +25846,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/ethiopia-gesha-village-lot-137-2026/",
-          "price": "Rupture de stock",
+          "price": "35,00 €",
           "note": ""
         }
       ]
@@ -26251,7 +26575,7 @@
         {
           "site": "Substance",
           "url": "https://www.substancecafe.com/product/panama-black-moon-farm-chiroso-lot-55/",
-          "price": "45,00 €",
+          "price": "Rupture de stock",
           "note": ""
         }
       ]
@@ -28822,36 +29146,9 @@
       ]
     },
     {
-      "id": "valini-p91",
-      "roasterId": "valini",
-      "name": "Café Pure Origine Brésil...",
-      "origin": "Brésil",
-      "originCountry": "Brésil",
-      "process": "Nature",
-      "usage": null,
-      "variety": "Blend",
-      "producer": "BACANA",
-      "score": null,
-      "acidity": null,
-      "body": null,
-      "roast": null,
-      "flavors": "Chocolat, Noisette, Amande",
-      "desc": "Ce café brésilien offre un profil gustatif gourmand avec des notes de chocolat, noisette et amande.",
-      "imageUrl": "https://valini.fr/343-full_default/cafe-pure-origine-bresil-lilith.jpg",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Valini",
-          "url": "https://valini.fr/cafe/91-822-cafe-pure-origine-bresil-lilith.html",
-          "price": "8,50 €",
-          "note": ""
-        }
-      ]
-    },
-    {
       "id": "valini-p94",
       "roasterId": "valini",
-      "name": "Café Pure Origine Ethiopie...",
+      "name": "Café Pure Origine Ethiopie",
       "origin": "Ethiopie",
       "originCountry": "Ethiopie",
       "process": "Lavé",
@@ -28864,13 +29161,13 @@
       "roast": null,
       "flavors": "Fruits Rouges, Jasmin, Oranges",
       "desc": "Café monoorigine d'Éthiopie présentant un profil aromatique fruité et floral.",
-      "imageUrl": "https://valini.fr/369-full_default/cafe-ethiopie-nyala.jpg",
+      "imageUrl": "https://valini.fr/466-full_default/cafe-ethiopie-nyala.jpg",
       "available": true,
       "retailers": [
         {
           "site": "Valini",
           "url": "https://valini.fr/cafe/94-867-cafe-ethiopie-nyala.html",
-          "price": "12,90 €",
+          "price": "13,50 €",
           "note": ""
         }
       ]
@@ -28925,33 +29222,6 @@
           "site": "Valini",
           "url": "https://valini.fr/accueil/105-soledad-pepe-jijon.html",
           "price": "29,90 €",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "id": "valini-p104",
-      "roasterId": "valini",
-      "name": "Café Pure Origine Rwanda BAHO",
-      "origin": "Rwanda – province Ouest, région du Lac Kivu · Province Ouest, région du Lac Kivu",
-      "originCountry": "Rwanda – province Ouest, région du Lac Kivu",
-      "process": "Anaérobie",
-      "usage": null,
-      "variety": "Bourbon",
-      "producer": "Baho",
-      "score": null,
-      "acidity": null,
-      "body": "Soyeux",
-      "roast": null,
-      "flavors": "Melon, Thé vert, Raisin Un café délicat, moderne, à la fois fruité, raffiné",
-      "desc": "Ce Rwanda de haute altitude offre un profil fruité et raffiné, caractérisé par des notes de melon, thé vert et raisin, avec une texture soyeuse et équilibrée.",
-      "imageUrl": "https://valini.fr/426-full_default/cafe-ethiopie-nyala.jpg",
-      "available": true,
-      "retailers": [
-        {
-          "site": "Valini",
-          "url": "https://valini.fr/cafe/104-1017-cafe-ethiopie-nyala.html",
-          "price": "11,90 €",
           "note": ""
         }
       ]
@@ -29033,6 +29303,60 @@
           "site": "Valini",
           "url": "https://valini.fr/accueil/108-Esmeralda.html",
           "price": "24,90 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "valini-p110",
+      "roasterId": "valini",
+      "name": "Café Pure Origine Brésil...",
+      "origin": "Brésil",
+      "originCountry": "Brésil",
+      "process": "Nature",
+      "usage": null,
+      "variety": "Blend",
+      "producer": "Volcanes",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://valini.fr/471-full_default/cafe-pure-origine-bresil-lilith.jpg",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Valini",
+          "url": "https://valini.fr/cafe/110-1062-cafe-pure-origine-bresil-lilith.html",
+          "price": "9,90 €",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "valini-p109",
+      "roasterId": "valini",
+      "name": "Café Pure Origine...",
+      "origin": "Guatemala",
+      "originCountry": "Guatemala",
+      "process": "Nature",
+      "usage": null,
+      "variety": null,
+      "producer": "EL PANAL",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "roast": null,
+      "flavors": null,
+      "desc": null,
+      "imageUrl": "https://valini.fr/465-full_default/cafe-ethiopie-nyala.jpg",
+      "available": true,
+      "retailers": [
+        {
+          "site": "Valini",
+          "url": "https://valini.fr/cafe/109-1047-cafe-ethiopie-nyala.html",
+          "price": "13,90 €",
           "note": ""
         }
       ]

@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.cime-cafe.fr/pub/media/config/default/CIME-Logotype-home-123x110_2_.svg"
   },
-  "scrapedAt": "2026-11-16T13:33:11Z",
+  "scrapedAt": "2026-11-23T15:54:24Z",
   "products": [
     {
       "id": "cime-p517",
@@ -48,7 +48,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p516",
@@ -196,7 +196,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p542",
@@ -233,7 +233,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p541",
@@ -270,7 +270,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p538",
@@ -307,7 +307,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p508",
@@ -451,7 +451,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p153",
@@ -488,7 +488,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p85",
@@ -562,7 +562,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p552",
@@ -599,7 +599,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:30:00Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p551",
@@ -636,7 +636,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:30:00Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p555",
@@ -672,7 +672,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p554",
@@ -709,7 +709,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p553",
@@ -746,7 +746,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     },
     {
       "id": "cime-p387",
@@ -783,7 +783,79 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-16T13:33:11Z"
+      "lastSeenAt": "2026-11-23T15:54:24Z"
+    },
+    {
+      "id": "cime-p563",
+      "name": "Bourbon 120N Profil Filtre",
+      "originCountry": "El Salvador",
+      "originDetail": null,
+      "process": null,
+      "variety": "Bourbon Rouge",
+      "producer": "Finca El Salvador",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": [
+        "Cerise",
+        "Chocolat noir",
+        "Fruits rouges"
+      ],
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.cime-cafe.fr/pub/media/catalog/product/cache/a2212fa664cb1d1800b67d5b8d9c1408/r/e/red_bourbon_el_salvador_website.jpg",
+      "retailers": [
+        {
+          "site": "Cime",
+          "url": "https://www.cime-cafe.fr/elsalvador_redbourbon_fes_filter_coffee_cime.html",
+          "price": 17.5,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-23T15:54:24Z",
+      "lastSeenAt": "2026-11-23T15:54:24Z"
+    },
+    {
+      "id": "cime-p562",
+      "name": "Siko- Profil Filtre",
+      "originCountry": "Éthiopie",
+      "originDetail": null,
+      "process": null,
+      "variety": "Heirloom",
+      "producer": "Guji",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": [
+        "Floral · Pêche · Abricot"
+      ],
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.cime-cafe.fr/pub/media/catalog/product/cache/a2212fa664cb1d1800b67d5b8d9c1408/s/i/siko_webshot.jpg",
+      "retailers": [
+        {
+          "site": "Cime",
+          "url": "https://www.cime-cafe.fr/siko_ethiopia_washed_filter_coffee_cime.html",
+          "price": 19.5,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-23T15:54:24Z",
+      "lastSeenAt": "2026-11-23T15:54:24Z"
     }
   ]
 }

@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://cafe1802.fr/cdn/shop/files/LOGO_CAFE1802_BLANC_BASELINE_4x_419e774b-db6f-41e1-a15b-f9b5fa157214.png?v=1625776975&width=300"
   },
-  "scrapedAt": "2026-11-16T13:33:20Z",
+  "scrapedAt": "2026-11-23T15:54:36Z",
   "products": [
     {
       "id": "cafe-1802-bella-vista-zarza-colombie-natural",
@@ -81,7 +81,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:17:38Z",
       "lastSeenAt": "2026-11-16T13:33:20Z"
     },
@@ -123,7 +123,7 @@
     },
     {
       "id": "cafe-1802-buena-vista-colombie",
-      "name": "RIGOBERTO - Colombie - fermentation  oxydative",
+      "name": "Rigoberto - Colombie - Pacamara fermentation  oxydative",
       "originCountry": "Colombie",
       "originDetail": "Salando Blanco, Huila",
       "process": "Fermentation oxydative",
@@ -137,7 +137,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/ribogerto.png?v=1789638823",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/ribogerto.png?v=1795181772",
       "retailers": [
         {
           "site": "Café 1802",
@@ -152,7 +152,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:25:15Z",
-      "lastSeenAt": "2026-11-16T13:33:20Z"
+      "lastSeenAt": "2026-11-23T15:54:36Z"
     },
     {
       "id": "cafe-1802-san-miguel-bio",
@@ -170,7 +170,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/San_Miguel_e7db059b-5131-49d7-b1f7-2bd7279d7fba.png?v=1781606743",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/San_Miguel_e7db059b-5131-49d7-b1f7-2bd7279d7fba.png?v=1795181891",
       "retailers": [
         {
           "site": "Café 1802",
@@ -185,7 +185,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-28T05:21:46Z",
-      "lastSeenAt": "2026-11-16T13:33:20Z"
+      "lastSeenAt": "2026-11-23T15:54:36Z"
     },
     {
       "id": "cafe-1802-gaseke-rwanda-naturel",
@@ -203,7 +203,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/Gaseke.png?v=1790691134",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0349/5673/8698/files/Gaseke.png?v=1795181740",
       "retailers": [
         {
           "site": "Café 1802",
@@ -218,7 +218,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:30:15Z",
-      "lastSeenAt": "2026-11-16T13:33:20Z"
+      "lastSeenAt": "2026-11-23T15:54:36Z"
     },
     {
       "id": "cafe-1802-el-oregano-guatemala",
@@ -251,7 +251,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-09T13:50:04Z",
-      "lastSeenAt": "2026-11-16T13:33:20Z"
+      "lastSeenAt": "2026-11-23T15:54:36Z"
     },
     {
       "id": "cafe-1802-zarza-colombie-honey",
@@ -284,7 +284,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-09T13:50:04Z",
-      "lastSeenAt": "2026-11-16T13:33:20Z"
+      "lastSeenAt": "2026-11-23T15:54:36Z"
     }
   ]
 }

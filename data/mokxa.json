@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.cafemokxa.com/cdn/shop/files/LOGOVERT2025.png?crop=center&height=42&v=1758117772&width=420"
   },
-  "scrapedAt": "2026-11-16T13:30:02Z",
+  "scrapedAt": "2026-11-23T15:49:43Z",
   "products": [
     {
       "id": "mokxa-cafe-de-poche",
@@ -37,14 +37,14 @@
           "price": 2.0,
           "currency": "EUR",
           "unitWeightG": 12,
-          "priceNote": "à partir de",
+          "priceNote": null,
           "inStock": true,
           "stockStatus": "instock"
         }
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-cafe-saudade-blend",
@@ -82,7 +82,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-cafe-notorious-rob-blend",
@@ -119,7 +119,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-sitiodatorre",
@@ -196,7 +196,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-santarosa-guatemala-bio",
@@ -270,7 +270,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-taba-cafe-du-rwanda",
@@ -307,7 +307,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-decafeine-cafe-de-colombie",
@@ -344,7 +344,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-coba-cafe-dethiopie",
@@ -449,7 +449,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-los-lirios-cafe-du-nicaragua-bio-2026",
@@ -637,7 +637,7 @@
     },
     {
       "id": "mokxa-rio-brilhante-cafe-du-bresil",
-      "name": "Rio Brilhante - Café du Brésil",
+      "name": "Sitio Da Torre - Café du Brésil",
       "originCountry": "Brésil",
       "originDetail": "Cerrado Mineiro",
       "process": null,
@@ -651,7 +651,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/BresilRioBrilhante03.jpg?v=1791796755",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/JulienSitio01.jpg?v=1794907881",
       "retailers": [
         {
           "site": "Mokxa",
@@ -666,7 +666,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:57:37Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-la-llanara-cafe-de-colombie-15ans",
@@ -730,7 +730,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-10-12T12:57:37Z",
       "lastSeenAt": "2026-11-16T13:30:02Z"
     },
@@ -765,7 +765,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-19T10:40:21Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-chelbesa-cafe-ethiopie",
@@ -796,7 +796,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-10-19T10:40:21Z",
       "lastSeenAt": "2026-11-16T13:30:02Z"
     },
@@ -831,7 +831,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-02T13:19:16Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     },
     {
       "id": "mokxa-nueva-segovia-cafe-du-nicaragua",
@@ -864,7 +864,40 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-02T13:19:16Z",
-      "lastSeenAt": "2026-11-16T13:30:02Z"
+      "lastSeenAt": "2026-11-23T15:49:43Z"
+    },
+    {
+      "id": "mokxa-gerba-dogo-cafe-dethiopie-bio",
+      "name": "Gerba Dogo - Café d'Éthiopie BIO",
+      "originCountry": "Éthiopie",
+      "originDetail": "Bule Hora, Guji",
+      "process": null,
+      "variety": "Heirloom",
+      "producer": "Shonora Coffee",
+      "score": 86.5,
+      "acidity": null,
+      "body": null,
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/GerbaDogoBio03.jpg?v=1794827079",
+      "retailers": [
+        {
+          "site": "Mokxa",
+          "url": "https://cafemokxa.com/products/gerba-dogo-cafe-dethiopie-bio",
+          "price": 14.0,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-23T15:49:43Z",
+      "lastSeenAt": "2026-11-23T15:49:43Z"
     }
   ]
 }
