@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.loutsa.fr/cdn/shop/files/logo_loutsa_bd792704-1484-4315-acae-e1dec4c59955.png?v=1779124029&width=1005"
   },
-  "scrapedAt": "2026-11-23T15:50:04Z",
+  "scrapedAt": "2026-11-30T16:45:24Z",
   "products": [
     {
       "id": "loutsa-cafe-salvador-apanea",
@@ -44,7 +44,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-ethiopie-chelchele",
@@ -160,7 +160,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-signature-mouffetard-1",
@@ -236,7 +236,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-bresil-peaberry",
@@ -311,7 +311,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-coffret-gastronomique",
@@ -416,7 +416,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-fazenda-rio",
@@ -455,7 +455,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-de-paris-bio",
@@ -494,7 +494,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-de-lyon-bio",
@@ -534,7 +534,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-copie-de-arhuaco-bio",
@@ -567,7 +567,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-trio-espresso-3-cafes-pures-origines",
@@ -600,7 +600,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-italian-roast",
@@ -638,7 +638,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-espresso",
@@ -676,7 +676,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-arabica-indonesie-bio",
@@ -715,7 +715,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-deca-sueno",
@@ -753,7 +753,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-arabica-perou-bio",
@@ -792,7 +792,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-colombie-bio-voile-ocean-clean",
@@ -832,7 +832,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-arabica-ethiopie",
@@ -871,7 +871,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-solidaire-octobre-rose",
@@ -904,7 +904,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:27:20Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-lot-octobre-rose-movember",
@@ -937,7 +937,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-19T10:41:02Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-movember-cafe-engage",
@@ -970,7 +970,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-19T10:41:02Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-coffret-gastronomique-1",
@@ -1036,7 +1036,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-16T13:30:28Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-mitapila-ouganda",
@@ -1069,7 +1069,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-16T13:30:28Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     },
     {
       "id": "loutsa-cafe-kenya-kiriga",
@@ -1102,7 +1102,141 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:50:04Z",
-      "lastSeenAt": "2026-11-23T15:50:04Z"
+      "lastSeenAt": "2026-11-30T16:45:24Z"
+    },
+    {
+      "id": "loutsa-cafe-grand-cru-de-colombie-el-diviso",
+      "name": "CAFE GRAND CRU DE COLOMBIE EL DIVISO",
+      "originCountry": "Colombie",
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": 85.5,
+      "acidity": null,
+      "body": "Soyeux et équilibré",
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/post-insta_EL-DIVISO_1080x1350_ef4d8aac-583d-4506-bfd8-7b9a97ed9b19.jpg?v=1794822169",
+      "retailers": [
+        {
+          "site": "Loutsa",
+          "url": "https://loutsa.fr/products/cafe-grand-cru-de-colombie-el-diviso",
+          "price": 18.8,
+          "currency": "EUR",
+          "unitWeightG": 200,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-30T16:45:24Z",
+      "lastSeenAt": "2026-11-30T16:45:24Z"
+    },
+    {
+      "id": "loutsa-cafe-grand-cru-de-colombie-zarza",
+      "name": "CAFE GRAND CRU DE COLOMBIE ZARZA - WUSH WUSH (MICRO LOT)",
+      "originCountry": "Colombie",
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": 87.5,
+      "acidity": null,
+      "body": "Juteux et expressif",
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/post-insta_ZARZA_1080x1350_1.jpg?v=1795789130",
+      "retailers": [
+        {
+          "site": "Loutsa",
+          "url": "https://loutsa.fr/products/cafe-grand-cru-de-colombie-zarza",
+          "price": 24.8,
+          "currency": "EUR",
+          "unitWeightG": 200,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-30T16:45:24Z",
+      "lastSeenAt": "2026-11-30T16:45:24Z"
+    },
+    {
+      "id": "loutsa-coffret-pure-origine",
+      "name": "LE COFFRET PURE ORIGINE 🍃",
+      "originCountry": null,
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/le-coffret-pure-origine-1022758.jpg?v=1795825878",
+      "retailers": [
+        {
+          "site": "Loutsa",
+          "url": "https://loutsa.fr/products/coffret-pure-origine",
+          "price": 17.8,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-30T16:45:24Z",
+      "lastSeenAt": "2026-11-30T16:45:24Z"
+    },
+    {
+      "id": "loutsa-le-coffret-prestige",
+      "name": "LE COFFRET PRESTIGE ✨",
+      "originCountry": null,
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": 85.5,
+      "acidity": null,
+      "body": null,
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": [
+        "en Colombie"
+      ],
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/le-coffret-prestige-4336832.png?v=1795825884",
+      "retailers": [
+        {
+          "site": "Loutsa",
+          "url": "https://loutsa.fr/products/le-coffret-prestige",
+          "price": 34.7,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-11-30T16:45:24Z",
+      "lastSeenAt": "2026-11-30T16:45:24Z"
     }
   ]
 }
