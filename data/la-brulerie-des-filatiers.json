@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.labruleriedesfilatiers.fr/web/image/website/1/logo/La%20Br%C3%BBlerie%20des%20Filatiers?unique=8038835"
   },
-  "scrapedAt": "2026-11-30T16:48:47Z",
+  "scrapedAt": "2026-12-07T16:51:57Z",
   "products": [
     {
       "id": "la-brulerie-des-filatiers-p642",
@@ -47,7 +47,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p801",
@@ -83,7 +83,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p803",
@@ -120,7 +120,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p804",
@@ -157,7 +157,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p800",
@@ -194,7 +194,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p645",
@@ -232,7 +232,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p906",
@@ -340,7 +340,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p648",
@@ -377,7 +377,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p651",
@@ -410,7 +410,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p930",
@@ -443,7 +443,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p814",
@@ -474,7 +474,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:17:21Z",
       "lastSeenAt": "2026-11-30T16:48:47Z"
     },
@@ -494,7 +494,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": "Café d'exception de Sidama en Éthiopie, classé Grade 1, traité en nature avec fermentation aux levures et cultivé en altitude, torréfié artisanalement.",
-      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1904/image_512/ETHIOPIE%20-%20Sidama%20-%20Bombe%20G1?unique=19c3081",
+      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1904/image_512/ETHIOPIE%20-%20Sidama%20-%20Bombe%20G1?unique=823230c",
       "retailers": [
         {
           "site": "La Brûlerie des Filatiers",
@@ -509,7 +509,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p653",
@@ -544,7 +544,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p655",
@@ -584,7 +584,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p1903",
@@ -602,7 +602,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": "Un café guatémaltèque de montagne traité par voie naturelle, issu d'une coopérative locale et torréfié artisanalement.",
-      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1903/image_512/GUATEMALA%20-%20Huehuetenango%20-%20El%20Panal?unique=f3bf319",
+      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1903/image_512/GUATEMALA%20-%20Huehuetenango%20-%20El%20Panal?unique=f14524f",
       "retailers": [
         {
           "site": "La Brûlerie des Filatiers",
@@ -617,7 +617,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p614",
@@ -650,7 +650,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p657",
@@ -681,9 +681,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:17:21Z",
-      "lastSeenAt": "2026-11-09T13:49:29Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p1927",
@@ -718,13 +718,13 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-14T05:21:43Z",
       "lastSeenAt": "2026-11-30T16:48:47Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p1901",
-      "name": "HONDURAS - Comayagua - Santa Lucia (Bio)",
+      "name": "HONDURAS - Comayagua - Santa Lucia",
       "originCountry": "Honduras",
       "originDetail": "Comayagua, Santa Lucia",
       "process": "Honey",
@@ -738,11 +738,11 @@
       "flavors": null,
       "harvestYear": null,
       "description": "Café biologique de Comayagua au Honduras, issu d'une collaboration de producteurs locaux et traité en honey process, torréfié artisanalement à Toulouse.",
-      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1901/image_512/HONDURAS%20-%20Comayagua%20-%20Santa%20Lucia%20%28Bio%29?unique=829c7ac",
+      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1901/image_512/HONDURAS%20-%20Comayagua%20-%20Santa%20Lucia?unique=ab3fdcf",
       "retailers": [
         {
           "site": "La Brûlerie des Filatiers",
-          "url": "https://labruleriedesfilatiers.fr/shop/honduras-comayagua-santa-lucia-bio-1901",
+          "url": "https://labruleriedesfilatiers.fr/shop/honduras-comayagua-santa-lucia-1901",
           "price": 11.18,
           "currency": "EUR",
           "unitWeightG": 250,
@@ -751,9 +751,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-14T05:21:43Z",
-      "lastSeenAt": "2026-10-05T05:29:33Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p905",
@@ -771,7 +771,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/905/image_512/Ethiopie%20-%20Tullu%20Demtu%20-%20Guji?unique=7a50724",
+      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/905/image_512/Ethiopie%20-%20Tullu%20Demtu%20-%20Guji?unique=09d3f46",
       "retailers": [
         {
           "site": "La Brûlerie des Filatiers",
@@ -786,7 +786,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:24:39Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     },
     {
       "id": "la-brulerie-des-filatiers-p872",
@@ -817,7 +817,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-11-16T13:32:45Z",
       "lastSeenAt": "2026-11-30T16:48:47Z"
     },
@@ -837,7 +837,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1998/image_512/%5BCOMM-CO-WUCHII%5D%20Colombie%20-%20404%20Wuchii%20-%20Jieru%20-%20Cafe%20Agrario?unique=2e184fd",
+      "imageUrl": "https://labruleriedesfilatiers.fr/web/image/product.template/1998/image_512/%5BCOMM-CO-WUCHII%5D%20Colombie%20-%20404%20Wuchii%20-%20Jieru%20-%20Cafe%20Agrario?unique=27ceb5a",
       "retailers": [
         {
           "site": "La Brûlerie des Filatiers",
@@ -852,7 +852,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:48:47Z",
-      "lastSeenAt": "2026-11-30T16:48:47Z"
+      "lastSeenAt": "2026-12-07T16:51:57Z"
     }
   ]
 }

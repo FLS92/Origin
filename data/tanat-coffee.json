@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://tanat.coffee/wp-content/uploads/2024/12/tanat-logo.svg"
   },
-  "scrapedAt": "2026-11-30T16:44:31Z",
+  "scrapedAt": "2026-12-07T16:47:42Z",
   "products": [
     {
       "id": "tanat-coffee-muthuaini-aa-washed",
@@ -67,22 +67,22 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://tanat.coffee/wp-content/uploads/2025/03/PAQUETWEB_NestorEstateWashed.png",
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-NLEstateWashed1.webp",
       "retailers": [
         {
           "site": "Tanat Coffee",
           "url": "https://tanat.coffee/boutique/cafe-nestor-lasso-colombie/",
-          "price": 13.9,
+          "price": 17.9,
           "currency": "EUR",
           "unitWeightG": 200,
           "priceNote": "à partir de",
-          "inStock": false,
-          "stockStatus": "outofstock"
+          "inStock": true,
+          "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-09-14T05:17:40Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-ngacha-estate-yellow-honey",
@@ -295,7 +295,7 @@
       ],
       "harvestYear": null,
       "description": "Un café de la région de Boquete cultivé à altitude élevée, traité en honey avec séchage maîtrisé pour préserver la complexité aromatique. Ce Geisha panaméen exprime le terroir avec des notes florales, fruitées et lumineuses.",
-      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/08/Lino6HC_BOX.jpg",
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/08/MOCKUPBOX_Lino6HC_BOX.jpg",
       "retailers": [
         {
           "site": "Tanat Coffee",
@@ -304,13 +304,13 @@
           "currency": "EUR",
           "unitWeightG": 60,
           "priceNote": null,
-          "inStock": true,
-          "stockStatus": "instock"
+          "inStock": false,
+          "stockStatus": "outofstock"
         }
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-gathaithi-aa-washed",
@@ -564,7 +564,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:15:58Z",
       "lastSeenAt": "2026-11-30T16:44:31Z"
     },
@@ -969,7 +969,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-la-riviera-pink-bourbon",
@@ -1006,7 +1006,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-gesha-village-surma-semi-anaerobic-26-e22",
@@ -1152,7 +1152,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-sophia-gw2-estacion",
@@ -1330,7 +1330,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-rumudamo-washed",
@@ -1404,7 +1404,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-nestor-lasso-typica-mejorado-natural",
@@ -1913,7 +1913,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cafe-moka-lekempti-ethiopie",
@@ -1950,7 +1950,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cafe-todosantarita-guatemala",
@@ -1987,7 +1987,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cafe-blend-kawa-espresso",
@@ -2022,7 +2022,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-blend-espresso-bio",
@@ -2057,7 +2057,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cafe-rosa-blend-bio-espresso",
@@ -2092,7 +2092,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cafe-blend-189-bio-espresso",
@@ -2128,7 +2128,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cafe-boa-esperanca-bresil",
@@ -2163,7 +2163,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:58Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-santa-elena-geisha-aura",
@@ -2237,7 +2237,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T13:12:56Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-lost-origin-santa-teresa-gw-289",
@@ -2348,7 +2348,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-14T05:17:40Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-elto-elora-rf8-natural",
@@ -2423,7 +2423,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-14T05:17:40Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-la-riviera-anaerobic",
@@ -2694,7 +2694,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-coffret-plaq-x-tanat",
@@ -2727,7 +2727,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-alo-anaerobic-washed",
@@ -2760,7 +2760,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-alex-vargas-pink-bourbon-natural",
@@ -2787,13 +2787,13 @@
           "currency": "EUR",
           "unitWeightG": 200,
           "priceNote": "à partir de",
-          "inStock": true,
-          "stockStatus": "instock"
+          "inStock": false,
+          "stockStatus": "outofstock"
         }
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-las-flores-pink-bourbon-decaf",
@@ -2826,7 +2826,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-keramo-washed",
@@ -2859,7 +2859,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-adaura-finca-lorayne-geisha-natural-oxydation-drd",
@@ -2892,7 +2892,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-don-juan-meza-caturra-washed",
@@ -2925,7 +2925,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-aristobulo-rayo-mendes-geisha-washed-tolima-auction-lot-1",
@@ -2958,7 +2958,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-alto-bambito-geisha-honey-lot-2",
@@ -2991,7 +2991,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-lamastus-auction-1600-egw-aguacate-drd-washed",
@@ -3024,7 +3024,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-chevas-gn-orion-007",
@@ -3057,7 +3057,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-1890-geisha-traditionnal-washed",
@@ -3075,7 +3075,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUP-GeishaTW.png",
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUP-GeishaTraditionalW.jpg",
       "retailers": [
         {
           "site": "Tanat Coffee",
@@ -3090,7 +3090,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-altieri-dilgo-gn-rff5-2104",
@@ -3123,7 +3123,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-gesha-village-gva-rsv-3-oma-g31-natural-an",
@@ -3141,7 +3141,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUP-geshavillage-gva-rsv-omag31.webp",
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUP-geshavillage-gva-rsv3-omag31.jpg",
       "retailers": [
         {
           "site": "Tanat Coffee",
@@ -3156,7 +3156,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-los-mendoza-geisha-2f-washed",
@@ -3189,7 +3189,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-alo-bekele-bute-140h-fermentation-washed",
@@ -3222,7 +3222,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-milan-chocolate-process",
@@ -3255,7 +3255,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-lost-origin-las-nubes-lot-321",
@@ -3288,7 +3288,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-adaura-finca-lorayne-geisha-natural-rh",
@@ -3321,7 +3321,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-el-destino-duende-gw6",
@@ -3354,7 +3354,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-milan-spice-kaza-triple-process",
@@ -3387,7 +3387,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-arara-farm-natural-lot-30",
@@ -3420,7 +3420,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-alo-digs-project-submerged-72h-natural",
@@ -3453,7 +3453,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cgle-cerro-azul-geisha-hybrid-washed",
@@ -3484,7 +3484,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-11-30T16:44:31Z",
       "lastSeenAt": "2026-11-30T16:44:31Z"
     },
@@ -3519,7 +3519,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-raro-washed",
@@ -3552,7 +3552,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-finca-capri-chiroso-washed",
@@ -3585,7 +3585,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-gicherori-aa-washed",
@@ -3618,7 +3618,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-cafe-el-injerto-geisha-guatemala",
@@ -3651,7 +3651,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-poma-geisha-cold-washed",
@@ -3669,7 +3669,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": null,
-      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/10/2026_BOX_MOCKUP-pomaGCW.webp",
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/10/2026_BOX_MOCKUP-pomaGeishaCWPoma.jpg",
       "retailers": [
         {
           "site": "Tanat Coffee",
@@ -3684,7 +3684,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-la-serenata-aa-washed",
@@ -3717,7 +3717,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-elida-catuai-asd-td4-1304",
@@ -3750,7 +3750,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-elto-hamasho-72h",
@@ -3783,7 +3783,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-rancho-gomez-caturra-washed",
@@ -3816,7 +3816,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-janson-x-hacienda-gw191",
@@ -3849,7 +3849,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-hacienda-la-esmeralda-porton-5nb",
@@ -3882,7 +3882,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-suke-quto-kurume-honey",
@@ -3915,7 +3915,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-santa-elena-geisha-pinnacle",
@@ -3946,7 +3946,7 @@
           "stockStatus": "outofstock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-11-30T16:44:31Z",
       "lastSeenAt": "2026-11-30T16:44:31Z"
     },
@@ -3981,7 +3981,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-hacienda-la-esmeralda-montana-3nc",
@@ -4014,7 +4014,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     },
     {
       "id": "tanat-coffee-alo-sky-project-fl",
@@ -4047,7 +4047,304 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:31Z",
-      "lastSeenAt": "2026-11-30T16:44:31Z"
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-hachi-tena-biru-washed",
+      "name": "Hachi [Tena Biru Washed]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Anaérobie Lavée",
+      "variety": "Tena Biru",
+      "producer": "Diego Samuel Bermudez",
+      "score": 89,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-hachitenabiru.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/hachi-tena-biru-washed/",
+          "price": 26.9,
+          "currency": "EUR",
+          "unitWeightG": 100,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-abu-gn6270",
+      "name": "Abu [GN6270]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Double Phase Submerged Anaerobic, Naturel",
+      "variety": "Geisha",
+      "producer": "José Luttrell",
+      "score": 90,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-abu6270.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/abu-gn6270/",
+          "price": 37.9,
+          "currency": "EUR",
+          "unitWeightG": 100,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-bambito-geisha-natural",
+      "name": "Bambito [Geisha Natural]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Naturel",
+      "variety": "Geisha",
+      "producer": "Priscilla Amar de Gonzále",
+      "score": 91,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-bambitogieshanat.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/bambito-geisha-natural/",
+          "price": 55.9,
+          "currency": "EUR",
+          "unitWeightG": 100,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-la-hueca-gw-lot-63",
+      "name": "Black Moon [La Hueca GW Lot 63]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Lavé",
+      "variety": "Geisha",
+      "producer": "Hunter Tedman",
+      "score": 92,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-Black-Moon-_La-Hueca-GW-_63_-100g.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/la-hueca-gw-lot-63/",
+          "price": 56.9,
+          "currency": "EUR",
+          "unitWeightG": 100,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-guarumo-geisha-natural",
+      "name": "Guarumo [Geisha Natural]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Naturel",
+      "variety": "Geisha",
+      "producer": "Ratibor Hartmann",
+      "score": 91,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-GUARUMOGN.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/guarumo-geisha-natural/",
+          "price": 54.9,
+          "currency": "EUR",
+          "unitWeightG": 100,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-elida-loma-egn-asd-rf2d-2803",
+      "name": "Elida [Loma EGN ASD RF2D 2803]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "ASD - Anaérobie Slow Dry",
+      "variety": "Geisha",
+      "producer": "Wilford Lamastus",
+      "score": 91,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-Panama_Elida_Loma_EGN_ASD_RF2D_2803_.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/elida-loma-egn-asd-rf2d-2803/",
+          "price": 39.9,
+          "currency": "EUR",
+          "unitWeightG": 100,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-hacienda-la-esmeralda-buenos-aires-3banc",
+      "name": "Hacienda la Esmeralda [Buenos Aires 3BANC]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Anaérobie Naturelle, Honey Séchage Contrôlé",
+      "variety": "Geisha",
+      "producer": "Famille Peterson",
+      "score": 92,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-BuenosAires3BANC-HLE-.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/hacienda-la-esmeralda-buenos-aires-3banc/",
+          "price": 75.9,
+          "currency": "EUR",
+          "unitWeightG": 100,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-edinson-argote-marageisha-washed",
+      "name": "Edinson Argote [Marageisha Washed]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Choc Thermique, Lavé, Yeast Inoculation",
+      "variety": "Marageisha",
+      "producer": "Edinson Argote",
+      "score": 88,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-EdinsonArgoteMarageishaWashed.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/edinson-argote-marageisha-washed/",
+          "price": 27.9,
+          "currency": "EUR",
+          "unitWeightG": 200,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
+    },
+    {
+      "id": "tanat-coffee-nestor-lasso-yellow-papayo",
+      "name": "Nestor Lasso [Yellow Papayo]",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Anaérobie Naturelle, Choc Thermique",
+      "variety": "Yellow Papayo",
+      "producer": "Nestor Lasso",
+      "score": 88,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-YPNL.webp",
+      "retailers": [
+        {
+          "site": "Tanat Coffee",
+          "url": "https://tanat.coffee/boutique/nestor-lasso-yellow-papayo/",
+          "price": 26.9,
+          "currency": "EUR",
+          "unitWeightG": 200,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:47:42Z",
+      "lastSeenAt": "2026-12-07T16:47:42Z"
     }
   ]
 }

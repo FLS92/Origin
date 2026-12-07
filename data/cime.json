@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.cime-cafe.fr/pub/media/config/default/CIME-Logotype-home-123x110_2_.svg"
   },
-  "scrapedAt": "2026-11-30T16:49:11Z",
+  "scrapedAt": "2026-12-07T16:52:22Z",
   "products": [
     {
       "id": "cime-p517",
@@ -48,7 +48,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p516",
@@ -196,7 +196,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p542",
@@ -233,7 +233,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p541",
@@ -270,7 +270,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p538",
@@ -307,7 +307,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p508",
@@ -451,7 +451,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p153",
@@ -488,7 +488,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p85",
@@ -562,7 +562,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:30Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p552",
@@ -599,7 +599,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:30:00Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p551",
@@ -636,7 +636,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:30:00Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p555",
@@ -672,7 +672,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p554",
@@ -709,7 +709,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p553",
@@ -746,7 +746,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p387",
@@ -783,7 +783,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T13:00:57Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p563",
@@ -820,7 +820,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:54:24Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     },
     {
       "id": "cime-p562",
@@ -844,7 +844,7 @@
       "retailers": [
         {
           "site": "Cime",
-          "url": "https://www.cime-cafe.fr/siko_ethiopia_washed_filter_coffee_cime.html",
+          "url": "https://www.cime-cafe.fr/siko_ethiopia_washed_filter_coffee_cime_1.html",
           "price": 19.5,
           "currency": "EUR",
           "unitWeightG": 250,
@@ -855,7 +855,116 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:54:24Z",
-      "lastSeenAt": "2026-11-30T16:49:11Z"
+      "lastSeenAt": "2026-12-07T16:52:22Z"
+    },
+    {
+      "id": "cime-p568",
+      "name": "Kanel",
+      "originCountry": "Colombie",
+      "originDetail": null,
+      "process": null,
+      "variety": "Castillo",
+      "producer": "Edinson Argote",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": [
+        "Cannelle · Pain d’épices · Vanille"
+      ],
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.cime-cafe.fr/pub/media/catalog/product/cache/a2212fa664cb1d1800b67d5b8d9c1408/k/a/kanel_webshop.jpg",
+      "retailers": [
+        {
+          "site": "Cime",
+          "url": "https://www.cime-cafe.fr/cafe_exception_kanel_colombie.html",
+          "price": 20.0,
+          "currency": "EUR",
+          "unitWeightG": 150,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:52:22Z",
+      "lastSeenAt": "2026-12-07T16:52:22Z"
+    },
+    {
+      "id": "cime-p566",
+      "name": "Geisha Clouds",
+      "originCountry": "Colombie",
+      "originDetail": null,
+      "process": null,
+      "variety": "Geisha",
+      "producer": "Finca San Pedro",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": [
+        "Rose",
+        "Kiwi",
+        "Citronnelle"
+      ],
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.cime-cafe.fr/pub/media/catalog/product/cache/a2212fa664cb1d1800b67d5b8d9c1408/g/e/geisha_clouds_webshop.jpg",
+      "retailers": [
+        {
+          "site": "Cime",
+          "url": "https://www.cime-cafe.fr/microlot_geisha_clouds_cime.html",
+          "price": 42.0,
+          "currency": "EUR",
+          "unitWeightG": 150,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:52:22Z",
+      "lastSeenAt": "2026-12-07T16:52:22Z"
+    },
+    {
+      "id": "cime-p570",
+      "name": "Blend Noël",
+      "originCountry": "Brésil, Colombie",
+      "originDetail": null,
+      "process": null,
+      "variety": "Assemblage",
+      "producer": "Guji",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": [
+        "CANNELLE",
+        "CHOCOLAT",
+        "MIEL"
+      ],
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.cime-cafe.fr/pub/media/catalog/product/cache/a2212fa664cb1d1800b67d5b8d9c1408/c/i/cime-xmaspackshot_x1a3153.jpeg",
+      "retailers": [
+        {
+          "site": "Cime",
+          "url": "https://www.cime-cafe.fr/blend_noel_coffee_cime.html",
+          "price": 16.9,
+          "currency": "EUR",
+          "unitWeightG": 200,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:52:22Z",
+      "lastSeenAt": "2026-12-07T16:52:22Z"
     }
   ]
 }

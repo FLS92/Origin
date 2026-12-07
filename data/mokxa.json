@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.cafemokxa.com/cdn/shop/files/LOGOVERT2025.png?crop=center&height=42&v=1758117772&width=420"
   },
-  "scrapedAt": "2026-11-30T16:44:57Z",
+  "scrapedAt": "2026-12-07T16:48:04Z",
   "products": [
     {
       "id": "mokxa-cafe-de-poche",
@@ -44,7 +44,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-cafe-saudade-blend",
@@ -82,7 +82,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-cafe-notorious-rob-blend",
@@ -119,7 +119,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-sitiodatorre",
@@ -196,7 +196,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-santarosa-guatemala-bio",
@@ -270,7 +270,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-taba-cafe-du-rwanda",
@@ -307,7 +307,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-decafeine-cafe-de-colombie",
@@ -344,7 +344,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-coba-cafe-dethiopie",
@@ -449,7 +449,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:08Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-los-lirios-cafe-du-nicaragua-bio-2026",
@@ -666,7 +666,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:57:37Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-la-llanara-cafe-de-colombie-15ans",
@@ -765,7 +765,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-19T10:40:21Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-chelbesa-cafe-ethiopie",
@@ -829,7 +829,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-11-02T13:19:16Z",
       "lastSeenAt": "2026-11-30T16:44:57Z"
     },
@@ -897,7 +897,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:49:43Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-kiifactory-cafe-de-kenya",
@@ -930,7 +930,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:57Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     },
     {
       "id": "mokxa-lactic-cafe-dethiopie",
@@ -963,7 +963,106 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:44:57Z",
-      "lastSeenAt": "2026-11-30T16:44:57Z"
+      "lastSeenAt": "2026-12-07T16:48:04Z"
+    },
+    {
+      "id": "mokxa-golden-temple-cafe-de-thailande",
+      "name": "Golden Temple - Café de Thailande",
+      "originCountry": "Thaïlande",
+      "originDetail": "Nan",
+      "process": null,
+      "variety": "Mix de variétés",
+      "producer": "AYASEN",
+      "score": 84,
+      "acidity": null,
+      "body": null,
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/fc1b16194fa5f57eeb4b70622a3b724f_9cac52f8-9436-4e7d-842f-8468309ea6ef.jpg?v=1795619190",
+      "retailers": [
+        {
+          "site": "Mokxa",
+          "url": "https://cafemokxa.com/products/golden-temple-cafe-de-thailande",
+          "price": 12.0,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:48:04Z",
+      "lastSeenAt": "2026-12-07T16:48:04Z"
+    },
+    {
+      "id": "mokxa-serinen-cafe-dindonesie",
+      "name": "Serinen - Café d'Indonésie",
+      "originCountry": "Indonésie",
+      "originDetail": "Gayo, Sumatra",
+      "process": null,
+      "variety": "Typica, Tim Tim",
+      "producer": "Adena",
+      "score": 86.5,
+      "acidity": null,
+      "body": null,
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/Gayo_OCT23_15.jpg?v=1795617138",
+      "retailers": [
+        {
+          "site": "Mokxa",
+          "url": "https://cafemokxa.com/products/serinen-cafe-dindonesie",
+          "price": 15.0,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:48:04Z",
+      "lastSeenAt": "2026-12-07T16:48:04Z"
+    },
+    {
+      "id": "mokxa-cordillera-del-fuego-cafe-du-costa-rica-copie",
+      "name": "Cordillera del Fuego - Café du Costa Rica",
+      "originCountry": "Costa Rica",
+      "originDetail": "El Alumbre, Tarrazu",
+      "process": null,
+      "variety": "Blend de variétés",
+      "producer": "Fernando Cordero",
+      "score": 88,
+      "acidity": null,
+      "body": null,
+      "method": "Omni",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0922/9074/4665/files/CordilleradelFuego03.jpg?v=1795787063",
+      "retailers": [
+        {
+          "site": "Mokxa",
+          "url": "https://cafemokxa.com/products/cordillera-del-fuego-cafe-du-costa-rica-copie",
+          "price": 19.0,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-07T16:48:04Z",
+      "lastSeenAt": "2026-12-07T16:48:04Z"
     }
   ]
 }
