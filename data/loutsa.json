@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.loutsa.fr/cdn/shop/files/logo_loutsa_bd792704-1484-4315-acae-e1dec4c59955.png?v=1779124029&width=1005"
   },
-  "scrapedAt": "2026-12-07T16:48:26Z",
+  "scrapedAt": "2026-12-14T22:10:48Z",
   "products": [
     {
       "id": "loutsa-cafe-salvador-apanea",
@@ -44,7 +44,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-ethiopie-chelchele",
@@ -125,7 +125,7 @@
     },
     {
       "id": "loutsa-geisha-cafe-dexception",
-      "name": "GEISHA COLOMBIE, CAFÉ D'EXCEPTION [ÉPUISÉ]",
+      "name": "GEISHA COLOMBIE, CAFÉ D'EXCEPTION",
       "originCountry": "Colombie",
       "originDetail": "Tolima",
       "process": "Lavé anaérobie",
@@ -160,7 +160,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-signature-mouffetard-1",
@@ -236,7 +236,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-bresil-peaberry",
@@ -311,7 +311,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-coffret-gastronomique",
@@ -401,7 +401,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": "Coffret contenant deux cafés d'espresso torréfiés (Espresso et Italian Roast) destinés aux machines à grains, conçus pour offrir intensité et richesse aromatique.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-expresso-duo-intenso-966339.jpg?v=1749047525",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-espresso-duo-intenso-4850868.png?v=1797069016",
       "retailers": [
         {
           "site": "Loutsa",
@@ -416,7 +416,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-fazenda-rio",
@@ -440,7 +440,7 @@
       ],
       "harvestYear": null,
       "description": "Café brésilien 100% arabica au profil gourmand, présentant des notes de chocolat et noisette issues de son traitement naturel, avec un corps équilibré.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-fazenda-rio-637056.jpg?v=1749047729",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-bresil-fazenda-rio-6415857.png?v=1797069010",
       "retailers": [
         {
           "site": "Loutsa",
@@ -455,7 +455,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-de-paris-bio",
@@ -479,7 +479,7 @@
       ],
       "harvestYear": null,
       "description": "Assemblage maison torréfié à Paris, proposant un profil équilibré aux notes de chocolat, caramel et agrumes avec une finale cacaotée persistante.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-de-paris-bio-4224427.jpg?v=1793837650",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/NEWS_PACKS250GR_vignetteWEB-2026_caf_C3_A9_de_paris.png?v=1797259391",
       "retailers": [
         {
           "site": "Loutsa",
@@ -494,7 +494,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-de-lyon-bio",
@@ -519,7 +519,7 @@
       ],
       "harvestYear": null,
       "description": "Assemblage maison torréfié à Lyon, caractérisé par des notes aromatiques de chocolat, amande et noisette, avec une acidité vive et un corps onctueux.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/CDL_vignetteWEB.jpg?v=1793785181",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/NEWS_PACKS250GR_vignetteWEB-2026_caf_C3_A9_de_lyon.png?v=1797259443",
       "retailers": [
         {
           "site": "Loutsa",
@@ -534,7 +534,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-copie-de-arhuaco-bio",
@@ -600,7 +600,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-italian-roast",
@@ -623,7 +623,7 @@
       ],
       "harvestYear": null,
       "description": "Assemblage signature d'arabicas d'altitude provenant de plusieurs origines, torréfié selon le style italien pour une préparation en espresso, avec des notes de chocolat et caramel.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/loutsa-machine-a-cafe-wmf-perfection-660-2.jpg?v=1796315294",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-espresso-duo-intenso-8876811.png?v=1797069016",
       "retailers": [
         {
           "site": "Loutsa",
@@ -638,7 +638,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-espresso",
@@ -676,7 +676,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-arabica-indonesie-bio",
@@ -700,7 +700,7 @@
       ],
       "harvestYear": null,
       "description": "Café indonésien d'altitude provenant de la plantation Ketiara à Sumatra, offrant un profil équilibré avec des notes boisées et tabacées, particulièrement adapté à la préparation en espresso.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/loutsa-cafe-en-grains-bio-indonesie-ketiara-gayo-1.png?v=1796315277",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-indonesie-ketiara-gayo-bio-1382318.png?v=1797069311",
       "retailers": [
         {
           "site": "Loutsa",
@@ -715,7 +715,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-deca-sueno",
@@ -738,7 +738,7 @@
       ],
       "harvestYear": null,
       "description": "Café décaféiné mexicain traité à l'eau sans produits chimiques, présentant des notes de caramel, amande, noisette et lavande.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/loutsa-cafe-en-grains-bio-du-mexique-deca-sueno-1.png?v=1796314848",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-mexique-deca-sueno-bio-5029091.png?v=1797069311",
       "retailers": [
         {
           "site": "Loutsa",
@@ -753,7 +753,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-arabica-perou-bio",
@@ -792,7 +792,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-colombie-bio-voile-ocean-clean",
@@ -832,7 +832,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-arabica-ethiopie",
@@ -856,7 +856,7 @@
       ],
       "harvestYear": null,
       "description": "Café éthiopien aux notes fruités subtiles de cerises et myrtilles, marqué par sa vivacité naturelle et ses saveurs sucrées.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/loutsa-cafe-en-grains-bio-ethiopie-habtamu-1.png?v=1796314848",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/cafe-ethiopie-habtamu-bio-2955635.png?v=1797069311",
       "retailers": [
         {
           "site": "Loutsa",
@@ -871,7 +871,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-solidaire-octobre-rose",
@@ -1036,7 +1036,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-16T13:30:28Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-mitapila-ouganda",
@@ -1069,7 +1069,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-16T13:30:28Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-kenya-kiriga",
@@ -1102,7 +1102,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:50:04Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-grand-cru-de-colombie-el-diviso",
@@ -1135,7 +1135,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-cafe-grand-cru-de-colombie-zarza",
@@ -1168,7 +1168,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-coffret-pure-origine",
@@ -1201,7 +1201,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-le-coffret-prestige",
@@ -1236,7 +1236,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     },
     {
       "id": "loutsa-coffret-cafe-filtre-trio",
@@ -1269,7 +1269,73 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-07T16:48:26Z",
-      "lastSeenAt": "2026-12-07T16:48:26Z"
+      "lastSeenAt": "2026-12-14T22:10:48Z"
+    },
+    {
+      "id": "loutsa-pack-decouverte-cafe-de-specialite-loutsa",
+      "name": "Pack Découverte Café de Spécialité Loutsa",
+      "originCountry": null,
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/pack-decouverte-cafe-de-specialite-loutsa-3797017.png?v=1791848603",
+      "retailers": [
+        {
+          "site": "Loutsa",
+          "url": "https://loutsa.fr/products/pack-decouverte-cafe-de-specialite-loutsa",
+          "price": 48.8,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-14T22:10:48Z",
+      "lastSeenAt": "2026-12-14T22:10:48Z"
+    },
+    {
+      "id": "loutsa-colis-couleur-cafe",
+      "name": "Coffret Couleur Café",
+      "originCountry": null,
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0767/8243/6668/files/coffret-couleur-cafe-9609253.png?v=1794218644",
+      "retailers": [
+        {
+          "site": "Loutsa",
+          "url": "https://loutsa.fr/products/colis-couleur-cafe",
+          "price": 38.8,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-14T22:10:48Z",
+      "lastSeenAt": "2026-12-14T22:10:48Z"
     }
   ]
 }

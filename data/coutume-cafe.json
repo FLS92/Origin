@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://coutumecafe.com/cdn/shop/files/logo_300_x_100_px.png?v=1778604970&width=400"
   },
-  "scrapedAt": "2026-12-07T16:45:07Z",
+  "scrapedAt": "2026-12-14T22:06:53Z",
   "products": [
     {
       "id": "coutume-cafe-coffee-lover",
@@ -475,9 +475,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-11-30T16:41:31Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-en-grains-ou-moulu-bresil-mogiana-250g",
@@ -512,9 +512,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-11-30T16:41:31Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-en-grains-ou-moulu-bresil-mogiana-2-kg",
@@ -549,9 +549,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-11-30T16:41:31Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-filadelfia",
@@ -769,7 +769,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-decafeine-mexique-sueno-250g",
@@ -804,7 +804,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-decafeine-mexique-sueno-2kg",
@@ -839,7 +839,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-bedaye-1kg",
@@ -876,7 +876,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-bedaye-250g",
@@ -913,7 +913,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-bedaye-2kg",
@@ -950,7 +950,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:07Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-sedi-loya-bio-2kg-copie",
@@ -1419,7 +1419,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-21T05:14:58Z",
       "lastSeenAt": "2026-12-07T16:45:07Z"
     },
@@ -1452,7 +1452,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-21T05:14:58Z",
       "lastSeenAt": "2026-12-07T16:45:07Z"
     },
@@ -1487,7 +1487,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:14:58Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-gerba-dogo-250g",
@@ -1520,7 +1520,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:14:58Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-honduras-marcala-1kg",
@@ -1553,7 +1553,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:14:58Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-honduras-marcala-250g",
@@ -1586,7 +1586,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:14:58Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-honduras-marcala-2kg",
@@ -1619,7 +1619,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:14:58Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-guatemala-tajumulco-2kg",
@@ -1685,7 +1685,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-burundi-butihinda-1kg-copie",
@@ -1718,7 +1718,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-banko-taratu-2kg",
@@ -1749,7 +1749,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-10-12T12:54:20Z",
       "lastSeenAt": "2026-12-07T16:45:07Z"
     },
@@ -1784,7 +1784,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-bule-hora-250g",
@@ -1817,7 +1817,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-ethiopie-bule-hora-2kg",
@@ -1850,7 +1850,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-kenya-nyeri-1kg",
@@ -1883,7 +1883,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-kenya-nyeri-250g",
@@ -1916,7 +1916,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-kenya-nyeri-2kg",
@@ -1949,7 +1949,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:54:20Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-colombie-filadelfia-1kg",
@@ -1982,7 +1982,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:46:49Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-colombie-filadelfia-250g-copie",
@@ -2048,7 +2048,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:46:49Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-colombie-la-cristalina-1kg",
@@ -2081,7 +2081,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:46:49Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-colombie-la-cristalina-250g",
@@ -2114,7 +2114,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:46:49Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-colombie-la-cristalina-2kg",
@@ -2147,7 +2147,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:46:49Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-grand-cru-san-gabriel-150g",
@@ -2180,7 +2180,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:46:49Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-specialite-colombie-filadelfia-250g",
@@ -2213,7 +2213,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:41:31Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-costa-rica-cordillera-del-fuego-1kg",
@@ -2246,7 +2246,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:41:31Z",
-      "lastSeenAt": "2026-12-07T16:45:07Z"
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     },
     {
       "id": "coutume-cafe-cafe-costa-rica-cordillera-250g",
@@ -2277,9 +2277,108 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-11-30T16:41:31Z",
       "lastSeenAt": "2026-12-07T16:45:07Z"
+    },
+    {
+      "id": "coutume-cafe-cafe-decafeine-mexique-santa-fe-1kg",
+      "name": "Café Décaféiné Mexique Santa Fé 1kg",
+      "originCountry": "Mexique",
+      "originDetail": "Chiapas",
+      "process": "Lavé",
+      "variety": null,
+      "producer": "Santa Fé",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/SANTA_FE_1KG.png?v=1796981962",
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-decafeine-mexique-santa-fe-1kg",
+          "price": 47.9,
+          "currency": "EUR",
+          "unitWeightG": 1000,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-14T22:06:53Z",
+      "lastSeenAt": "2026-12-14T22:06:53Z"
+    },
+    {
+      "id": "coutume-cafe-cafe-decafeine-mexique-santa-fe-250g",
+      "name": "Café Décaféiné Mexique Santa Fé 250g",
+      "originCountry": "Mexique",
+      "originDetail": "Chiapas",
+      "process": "Lavé",
+      "variety": null,
+      "producer": "Santa Fé",
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/SANTA_FE_250G.png?v=1796981962",
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/cafe-decafeine-mexique-santa-fe-250g",
+          "price": 14.9,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-14T22:06:53Z",
+      "lastSeenAt": "2026-12-14T22:06:53Z"
+    },
+    {
+      "id": "coutume-cafe-coffret-decouverte-cafe",
+      "name": "Coffret découverte Coutume",
+      "originCountry": null,
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/4549/8692/files/Bundle_3_cafes-4.png?v=1796979158",
+      "retailers": [
+        {
+          "site": "Coutume Café",
+          "url": "https://coutumecafe.com/products/coffret-decouverte-cafe",
+          "price": 49.9,
+          "currency": "EUR",
+          "unitWeightG": 750,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-14T22:06:53Z",
+      "lastSeenAt": "2026-12-14T22:06:53Z"
     }
   ]
 }
