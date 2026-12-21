@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.yellowpeak.fr/wp-content/uploads/elementor/thumbs/Logo-Yellow-Peak-torrefacteur-cafe-de-specialite-pau-1-qyp8s8axq94t7rcp0hmd3u4fj2k1o33ijao6rmhdw0.png"
   },
-  "scrapedAt": "2026-12-14T22:13:26Z",
+  "scrapedAt": "2026-12-21T12:51:27Z",
   "products": [
     {
       "id": "yellow-peak-cafe-doradito",
@@ -47,7 +47,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:47Z",
-      "lastSeenAt": "2026-12-14T22:13:26Z"
+      "lastSeenAt": "2026-12-21T12:51:27Z"
     },
     {
       "id": "yellow-peak-cafe-alapi-honey-du-bresil",
@@ -83,7 +83,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:47Z",
-      "lastSeenAt": "2026-12-14T22:13:26Z"
+      "lastSeenAt": "2026-12-21T12:51:27Z"
     },
     {
       "id": "yellow-peak-cafe-coucal",
@@ -155,7 +155,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:47Z",
-      "lastSeenAt": "2026-12-14T22:13:26Z"
+      "lastSeenAt": "2026-12-21T12:51:27Z"
     },
     {
       "id": "yellow-peak-cafe-decafeine-roupillon",
@@ -188,7 +188,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:47Z",
-      "lastSeenAt": "2026-12-14T22:13:26Z"
+      "lastSeenAt": "2026-12-21T12:51:27Z"
     },
     {
       "id": "yellow-peak-cafe-papou",
@@ -258,7 +258,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-14T05:20:45Z",
       "lastSeenAt": "2026-12-14T22:13:26Z"
     },
@@ -295,7 +295,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-14T05:20:45Z",
       "lastSeenAt": "2026-12-14T22:13:26Z"
     },
@@ -330,7 +330,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-26T10:56:29Z",
-      "lastSeenAt": "2026-12-14T22:13:26Z"
+      "lastSeenAt": "2026-12-21T12:51:27Z"
     },
     {
       "id": "yellow-peak-cafe-black-inca",
@@ -363,7 +363,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-26T10:56:29Z",
-      "lastSeenAt": "2026-12-14T22:13:26Z"
+      "lastSeenAt": "2026-12-21T12:51:27Z"
     },
     {
       "id": "yellow-peak-infusion-cascara",
@@ -396,7 +396,172 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-26T10:56:29Z",
-      "lastSeenAt": "2026-12-14T22:13:26Z"
+      "lastSeenAt": "2026-12-21T12:51:27Z"
+    },
+    {
+      "id": "yellow-peak-cafe-senegali-ethiopie",
+      "name": "Café Sénégali",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Nature",
+      "variety": "JARC varieties",
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.yellowpeak.fr/wp-content/uploads/2026/09/cafe-senegali-floral-myrtille-west-guji-ethiopie-yellow-peak-cafe-de-specialite-torrefacteur-pau.png",
+      "retailers": [
+        {
+          "site": "Yellow Peak",
+          "url": "https://www.yellowpeak.fr/boutique/cafe-senegali-ethiopie/",
+          "price": 16.5,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:51:27Z",
+      "lastSeenAt": "2026-12-21T12:51:27Z"
+    },
+    {
+      "id": "yellow-peak-cafe-arara-bresil",
+      "name": "Café Arara",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Honey",
+      "variety": "Arara",
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.yellowpeak.fr/wp-content/uploads/2026/12/cafe-arara-noisette-caramel-minas-gerais-bresil-process-honey-yellow-peak-torrefacteur-cafe-specialite-pau.png",
+      "retailers": [
+        {
+          "site": "Yellow Peak",
+          "url": "https://www.yellowpeak.fr/boutique/cafe-arara-bresil/",
+          "price": 15.0,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:51:27Z",
+      "lastSeenAt": "2026-12-21T12:51:27Z"
+    },
+    {
+      "id": "yellow-peak-cafe-tchagra-ethiopie",
+      "name": "Café Tchagra",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Nature",
+      "variety": "JARC varieties",
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.yellowpeak.fr/wp-content/uploads/2026/12/cafe-tchagra-fruits-rouges-jasmin-guji-ethiopie-process-naturel-yellow-peak-cafe-de-specialite-torrefacteur-pau.png",
+      "retailers": [
+        {
+          "site": "Yellow Peak",
+          "url": "https://www.yellowpeak.fr/boutique/cafe-tchagra-ethiopie/",
+          "price": 14.5,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:51:27Z",
+      "lastSeenAt": "2026-12-21T12:51:27Z"
+    },
+    {
+      "id": "yellow-peak-cafe-ortalis-bresil",
+      "name": "Café Ortalis",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Lavé",
+      "variety": "bourbon, caturra, catuai",
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.yellowpeak.fr/wp-content/uploads/2026/09/cafe-ortalis-chocolat-miel-agrumes-huehuetenango-guatemala-process-naturel-cerrado-yellow-peak-cafe-de-specialite-torrefacteur-pau.png",
+      "retailers": [
+        {
+          "site": "Yellow Peak",
+          "url": "https://www.yellowpeak.fr/boutique/cafe-ortalis-bresil/",
+          "price": 33.0,
+          "currency": "EUR",
+          "unitWeightG": 1000,
+          "priceNote": null,
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:51:27Z",
+      "lastSeenAt": "2026-12-21T12:51:27Z"
+    },
+    {
+      "id": "yellow-peak-cafe-ganga-ethiopie",
+      "name": "Café Ganga",
+      "originCountry": null,
+      "originDetail": null,
+      "process": "Lavé",
+      "variety": "Heirloom",
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.yellowpeak.fr/wp-content/uploads/2026/09/cafe-ganga-peche-fruits-tropicaux-yirgacheffe-ethiopie-process-lave-yellow-peak-cafe-de-specialite-torrefacteur-pau.png",
+      "retailers": [
+        {
+          "site": "Yellow Peak",
+          "url": "https://www.yellowpeak.fr/boutique/cafe-ganga-ethiopie/",
+          "price": 16.5,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:51:27Z",
+      "lastSeenAt": "2026-12-21T12:51:27Z"
     }
   ]
 }

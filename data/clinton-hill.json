@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://clintonhill.fr/wp-content/uploads/2023/05/cropped-cropped-Logo-horizontal-500-×-142-px.png"
   },
-  "scrapedAt": "2026-12-14T22:12:57Z",
+  "scrapedAt": "2026-12-21T12:51:00Z",
   "products": [
     {
       "id": "clinton-hill-bresil-san-antonio-torrefaction-espresso",
@@ -48,7 +48,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:38Z",
-      "lastSeenAt": "2026-12-14T22:12:57Z"
+      "lastSeenAt": "2026-12-21T12:51:00Z"
     },
     {
       "id": "clinton-hill-colombie-micro-lot-vino",
@@ -85,7 +85,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:38Z",
-      "lastSeenAt": "2026-12-14T22:12:57Z"
+      "lastSeenAt": "2026-12-21T12:51:00Z"
     },
     {
       "id": "clinton-hill-colombie-el-tambo-torrefaction-espresso",
@@ -122,7 +122,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:38Z",
-      "lastSeenAt": "2026-12-14T22:12:57Z"
+      "lastSeenAt": "2026-12-21T12:51:00Z"
     },
     {
       "id": "clinton-hill-mexique-bella-vista-omniroast",
@@ -159,7 +159,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:38Z",
-      "lastSeenAt": "2026-12-14T22:12:57Z"
+      "lastSeenAt": "2026-12-21T12:51:00Z"
     },
     {
       "id": "clinton-hill-colombie-el-tambo-torrefaction-filtre",
@@ -196,7 +196,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:38Z",
-      "lastSeenAt": "2026-12-14T22:12:57Z"
+      "lastSeenAt": "2026-12-21T12:51:00Z"
     },
     {
       "id": "clinton-hill-ethiopie-yirgacheffe",
@@ -234,7 +234,73 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:38Z",
-      "lastSeenAt": "2026-12-14T22:12:57Z"
+      "lastSeenAt": "2026-12-21T12:51:00Z"
+    },
+    {
+      "id": "clinton-hill-honduras-microlot-el-puente-torrefaction-espresso",
+      "name": "Honduras – Microlot El Puente – Torréfaction espresso",
+      "originCountry": "Honduras",
+      "originDetail": null,
+      "process": "Nature à fermentation prolongée",
+      "variety": "Catuai",
+      "producer": null,
+      "score": 87,
+      "acidity": null,
+      "body": null,
+      "method": "Espresso",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://clintonhill.fr/wp-content/uploads/2026/12/products.jpg",
+      "retailers": [
+        {
+          "site": "Clinton Hill",
+          "url": "https://clintonhill.fr/produit/honduras-microlot-el-puente-torrefaction-espresso/",
+          "price": 16.0,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:51:00Z",
+      "lastSeenAt": "2026-12-21T12:51:00Z"
+    },
+    {
+      "id": "clinton-hill-honduras-el-puente-torrefaction-filtre",
+      "name": "Honduras – Microlot El Puente – Torréfaction filtre",
+      "originCountry": "Honduras",
+      "originDetail": null,
+      "process": "Nature à fermentation prolongée",
+      "variety": "Catuai",
+      "producer": null,
+      "score": 87,
+      "acidity": null,
+      "body": null,
+      "method": "Filtre",
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://clintonhill.fr/wp-content/uploads/2026/12/products.jpg",
+      "retailers": [
+        {
+          "site": "Clinton Hill",
+          "url": "https://clintonhill.fr/produit/honduras-el-puente-torrefaction-filtre/",
+          "price": 16.0,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:51:00Z",
+      "lastSeenAt": "2026-12-21T12:51:00Z"
     }
   ]
 }

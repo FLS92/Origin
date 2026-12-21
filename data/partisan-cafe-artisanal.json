@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.parispartisancafe.com/cdn/shop/files/partisan_logo_FINAL_2_300x300.jpg?v=1613701133"
   },
-  "scrapedAt": "2026-12-14T22:08:33Z",
+  "scrapedAt": "2026-12-21T12:47:18Z",
   "products": [
     {
       "id": "partisan-cafe-artisanal-kenya-aa-kianyangi-250g",
@@ -128,7 +128,7 @@
       "flavors": null,
       "harvestYear": null,
       "description": "Café décaféiné de spécialité originaire de Huila en Colombie, composé de trois variétés cultivées en altitude et décaféiné naturellement à l'acétate d'éthyle.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2937/9492/files/Screenshot2025-10-05at10.00.39.png?v=1759651265",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2937/9492/files/Screenshot_2026-12-18_at_12.51.18.png?v=1797594736",
       "retailers": [
         {
           "site": "Partisan Café Artisanal",
@@ -143,7 +143,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:14Z",
-      "lastSeenAt": "2026-12-14T22:08:33Z"
+      "lastSeenAt": "2026-12-21T12:47:18Z"
     },
     {
       "id": "partisan-cafe-artisanal-italian-blend-250g-copy",
@@ -179,7 +179,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:15:14Z",
-      "lastSeenAt": "2026-12-14T22:08:33Z"
+      "lastSeenAt": "2026-12-21T12:47:18Z"
     },
     {
       "id": "partisan-cafe-artisanal-copy-of-copy-of-colombie-la-claudina-250g",
@@ -212,7 +212,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:16:24Z",
-      "lastSeenAt": "2026-12-14T22:08:33Z"
+      "lastSeenAt": "2026-12-21T12:47:18Z"
     },
     {
       "id": "partisan-cafe-artisanal-copy-of-colombie-madremonte-250g",
@@ -245,7 +245,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:16:24Z",
-      "lastSeenAt": "2026-12-14T22:08:33Z"
+      "lastSeenAt": "2026-12-21T12:47:18Z"
     },
     {
       "id": "partisan-cafe-artisanal-ethiopia-samii-chelbesa",
@@ -344,7 +344,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-26T10:53:07Z",
-      "lastSeenAt": "2026-12-14T22:08:33Z"
+      "lastSeenAt": "2026-12-21T12:47:18Z"
     },
     {
       "id": "partisan-cafe-artisanal-copy-of-italien-blend-250g",
@@ -377,7 +377,40 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-09T13:43:38Z",
-      "lastSeenAt": "2026-12-14T22:08:33Z"
+      "lastSeenAt": "2026-12-21T12:47:18Z"
+    },
+    {
+      "id": "partisan-cafe-artisanal-kenya-aa-rungeto-kii-250g",
+      "name": "KENYA AA RUNG'ETO KII 250g",
+      "originCountry": "Kenya",
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2937/9492/files/Screenshot_2026-12-18_at_12.51.09.png?v=1797594885",
+      "retailers": [
+        {
+          "site": "Partisan Café Artisanal",
+          "url": "https://parispartisancafe.com/products/kenya-aa-rungeto-kii-250g",
+          "price": 19.5,
+          "currency": "EUR",
+          "unitWeightG": 250,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-21T12:47:18Z",
+      "lastSeenAt": "2026-12-21T12:47:18Z"
     }
   ]
 }

@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.alchimiste-cafes.com/wp-content/uploads/2021/01/instagram-header.svg"
   },
-  "scrapedAt": "2026-12-14T22:13:17Z",
+  "scrapedAt": "2026-12-21T12:51:20Z",
   "products": [
     {
       "id": "l-alchimiste-gesha",
@@ -88,7 +88,7 @@
     {
       "id": "l-alchimiste-taba",
       "name": "Taba",
-      "originCountry": null,
+      "originCountry": "Rwanda",
       "originDetail": null,
       "process": null,
       "variety": "Bourbon rouge",
@@ -116,12 +116,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-githembe",
       "name": "Githembe AB",
-      "originCountry": null,
+      "originCountry": "Kenya",
       "originDetail": null,
       "process": null,
       "variety": "SL-28, SL-34, Ruiru 11, Batian",
@@ -149,7 +149,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-blend",
@@ -182,12 +182,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-campestre",
       "name": "Campestre",
-      "originCountry": null,
+      "originCountry": "Brésil",
       "originDetail": null,
       "process": null,
       "variety": "Catucai & Arara",
@@ -215,7 +215,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-phoenix",
@@ -248,7 +248,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-chevere-decafeine",
@@ -279,7 +279,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:40Z",
       "lastSeenAt": "2026-12-14T22:13:17Z"
     },
@@ -347,7 +347,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-how-to-make-the-best-coffee",
@@ -374,13 +374,13 @@
           "currency": "EUR",
           "unitWeightG": null,
           "priceNote": null,
-          "inStock": false,
-          "stockStatus": "outofstock"
+          "inStock": true,
+          "stockStatus": "instock"
         }
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-le-cafe-cest-pas-sorcier",
@@ -413,12 +413,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:40Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-alakanature",
       "name": "Alaka nature",
-      "originCountry": null,
+      "originCountry": "Ethiopie",
       "originDetail": null,
       "process": "Naturel",
       "variety": "Heirloom",
@@ -446,12 +446,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-21T05:20:58Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-alakalave",
       "name": "Alaka lavé",
-      "originCountry": null,
+      "originCountry": "Ethiopie",
       "originDetail": null,
       "process": "Lavé",
       "variety": "Heirloom",
@@ -479,12 +479,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-28T05:20:09Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-namisuni",
       "name": "Namisuni",
-      "originCountry": null,
+      "originCountry": "Ouganda",
       "originDetail": null,
       "process": null,
       "variety": "SL14 & SL28",
@@ -512,12 +512,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:28:37Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-dini",
       "name": "Dini",
-      "originCountry": null,
+      "originCountry": "Ethiopie",
       "originDetail": null,
       "process": null,
       "variety": "74140",
@@ -545,7 +545,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-12T12:59:21Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-coffret-afrique",
@@ -578,12 +578,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-07T16:50:58Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-losnaranjos",
       "name": "Los Naranjos",
-      "originCountry": null,
+      "originCountry": "Salvador",
       "originDetail": null,
       "process": null,
       "variety": "Pacamara",
@@ -611,12 +611,12 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-14T22:13:17Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     },
     {
       "id": "l-alchimiste-abachebsa",
       "name": "Abachebsa",
-      "originCountry": null,
+      "originCountry": "Ethiopie",
       "originDetail": null,
       "process": null,
       "variety": "Variétés endémiques",
@@ -644,7 +644,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-14T22:13:17Z",
-      "lastSeenAt": "2026-12-14T22:13:17Z"
+      "lastSeenAt": "2026-12-21T12:51:20Z"
     }
   ]
 }

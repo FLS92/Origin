@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://coffeemakers.fr/cdn/shop/files/animiertes-gif-von-online-umwandeln-de_300x300.gif?v=1625085482"
   },
-  "scrapedAt": "2026-12-14T22:15:33Z",
+  "scrapedAt": "2026-12-21T12:56:20Z",
   "products": [
     {
       "id": "coffee-makers-chelbesa-ethiopie-sachet-de-250g",
@@ -47,13 +47,13 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:17:56Z",
       "lastSeenAt": "2026-12-14T22:15:33Z"
     },
     {
       "id": "coffee-makers-taba-rawnda-sachet-de-250g",
-      "name": "TABA (Rawnda) sachet de 250g",
+      "name": "TABA BIO (Rawnda) sachet de 250g",
       "originCountry": "Rwanda",
       "originDetail": "Muhura",
       "process": "Nature",
@@ -87,11 +87,11 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-14T05:22:58Z",
-      "lastSeenAt": "2026-12-14T22:15:33Z"
+      "lastSeenAt": "2026-12-21T12:56:20Z"
     },
     {
       "id": "coffee-makers-lenca-honduras-sachet-de-250g",
-      "name": "LENCA (Honduras) sachet de 250g",
+      "name": "LENCA BIO (Honduras) sachet de 250g",
       "originCountry": "Honduras",
       "originDetail": "La Paz",
       "process": "Lavé",
@@ -125,7 +125,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-14T05:22:58Z",
-      "lastSeenAt": "2026-12-14T22:15:33Z"
+      "lastSeenAt": "2026-12-21T12:56:20Z"
     }
   ]
 }

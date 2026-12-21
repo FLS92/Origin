@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.lecafetoque.fr/web/image/website/1/logo/Lecafetoque?unique=7f0a17a"
   },
-  "scrapedAt": "2026-12-14T22:10:58Z",
+  "scrapedAt": "2026-12-21T12:48:50Z",
   "products": [
     {
       "id": "cafe-toque-p941",
@@ -47,7 +47,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -80,7 +80,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -113,7 +113,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -146,7 +146,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -179,7 +179,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -212,7 +212,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -245,7 +245,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -278,7 +278,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -311,7 +311,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -348,7 +348,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -381,7 +381,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -414,7 +414,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -447,7 +447,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -480,7 +480,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -513,7 +513,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -548,7 +548,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -581,7 +581,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -614,7 +614,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     },
@@ -650,7 +650,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:18Z",
       "lastSeenAt": "2026-12-14T22:10:58Z"
     }
