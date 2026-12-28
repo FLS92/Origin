@@ -11,7 +11,7 @@
     "notes": "Plateforme Wizishop (SaaS français), pas d'API JSON publique connue — scraping via parsing HTML des pages catégories/produits (contenu rendu côté serveur).",
     "logoUrl": "https://media.cdnws.com/_i/154691/751/3394/53/logo-kawaty-principal.jpeg"
   },
-  "scrapedAt": "2026-12-21T12:56:39Z",
+  "scrapedAt": "2026-12-28T14:07:29Z",
   "products": [
     {
       "id": "kawaty-1982",
@@ -47,7 +47,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-alta-mogiana",
@@ -120,7 +120,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-bridazul-nicaragua",
@@ -195,7 +195,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-cafe-aromatise-noisette",
@@ -230,7 +230,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-cafe-aromatise-vanille",
@@ -265,7 +265,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-colombie-sofia",
@@ -301,7 +301,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-guatemala-los-volcanes",
@@ -338,7 +338,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-honduras-lenca",
@@ -376,7 +376,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-kawaty-blend",
@@ -412,7 +412,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-melange-italien",
@@ -447,7 +447,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-mexique-chocaman",
@@ -483,7 +483,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-perou-sueno-decafeine",
@@ -519,7 +519,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-mokaharrar",
@@ -554,7 +554,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-sidamo-moka",
@@ -590,7 +590,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-nicaragua",
@@ -625,7 +625,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-perou-palomar",
@@ -658,9 +658,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-04T07:04:21Z",
-      "lastSeenAt": "2026-11-30T16:50:18Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-costarica-san-rafael-tarrazu",
@@ -870,7 +870,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-05T05:31:06Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-christmas-blend",
@@ -901,7 +901,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-12-07T16:53:25Z",
       "lastSeenAt": "2026-12-21T12:56:39Z"
     },
@@ -936,7 +936,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-07T16:53:25Z",
-      "lastSeenAt": "2026-12-21T12:56:39Z"
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     },
     {
       "id": "kawaty-gesha-guatemala-santa-felisa",
@@ -967,7 +967,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-12-07T16:53:25Z",
       "lastSeenAt": "2026-12-21T12:56:39Z"
     },
@@ -1000,9 +1000,42 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-12-07T16:53:25Z",
       "lastSeenAt": "2026-12-21T12:56:39Z"
+    },
+    {
+      "id": "kawaty-salvador-los-naranjos",
+      "name": "Salvador Los Naranjos",
+      "originCountry": "Salvador",
+      "originDetail": null,
+      "process": null,
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://media.cdnws.com/_i/154691/795/2670/97/microlots-paquets-90x140mm-4.png",
+      "retailers": [
+        {
+          "site": "Kawaty",
+          "url": "https://www.kawaty.fr/nos-cafes/les-signatures/salvador-los-naranjos.html",
+          "price": 17.0,
+          "currency": "EUR",
+          "unitWeightG": 1000,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-28T14:07:29Z",
+      "lastSeenAt": "2026-12-28T14:07:29Z"
     }
   ]
 }

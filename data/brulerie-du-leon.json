@@ -11,6 +11,6 @@
     "notes": "Marque soeur de Cafés Bozec (même famille/entreprise), sites distincts. | WooCommerce actif sur le site mais l'API Store (/wp-json/wc/store/v1/products) répond 404 \"aucune route correspondante\" — probablement une version de WooCommerce trop ancienne ou l'API désactivée. 0 produit récupéré, pas de solution générique appliquée (nécessiterait un scraper HTML dédié comme pour PrestaShop).",
     "logoUrl": null
   },
-  "scrapedAt": "2026-12-14T22:15:02Z",
+  "scrapedAt": "2026-12-28T14:06:39Z",
   "products": []
 }

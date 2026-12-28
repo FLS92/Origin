@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.kultivarcafe.fr/wp-content/uploads/2024/07/logo_mono.svg"
   },
-  "scrapedAt": "2026-12-14T22:14:50Z",
+  "scrapedAt": "2026-12-28T14:06:28Z",
   "products": [
     {
       "id": "kultivar-colombie-gesha-lave",
@@ -49,7 +49,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:32Z",
-      "lastSeenAt": "2026-12-14T22:14:50Z"
+      "lastSeenAt": "2026-12-28T14:06:28Z"
     },
     {
       "id": "kultivar-ethiopie-guji-nature",
@@ -84,7 +84,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:17:32Z",
       "lastSeenAt": "2026-12-14T22:14:50Z"
     },
@@ -123,7 +123,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:17:32Z",
-      "lastSeenAt": "2026-12-14T22:14:50Z"
+      "lastSeenAt": "2026-12-28T14:06:28Z"
     },
     {
       "id": "kultivar-los-nogales-lowcaf-typica",
@@ -161,7 +161,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-14T05:22:14Z",
-      "lastSeenAt": "2026-12-14T22:14:50Z"
+      "lastSeenAt": "2026-12-28T14:06:28Z"
     },
     {
       "id": "kultivar-bresil-minas-gerais",
@@ -194,7 +194,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-28T05:21:35Z",
-      "lastSeenAt": "2026-12-14T22:14:50Z"
+      "lastSeenAt": "2026-12-28T14:06:28Z"
     },
     {
       "id": "kultivar-kenya-ichuga-lave",
@@ -227,7 +227,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-09T13:49:57Z",
-      "lastSeenAt": "2026-12-14T22:14:50Z"
+      "lastSeenAt": "2026-12-28T14:06:28Z"
     },
     {
       "id": "kultivar-colombie-anaerobie",
@@ -260,7 +260,40 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-07T16:52:25Z",
-      "lastSeenAt": "2026-12-14T22:14:50Z"
+      "lastSeenAt": "2026-12-28T14:06:28Z"
+    },
+    {
+      "id": "kultivar-ethiopie-yirgacheffe-naturel-ayele-fulasa",
+      "name": "ETHIOPIE – YIRGACHEFFE – NATURE",
+      "originCountry": "Éthiopie",
+      "originDetail": null,
+      "process": "Naturel",
+      "variety": null,
+      "producer": null,
+      "score": null,
+      "acidity": null,
+      "body": null,
+      "method": null,
+      "roastLevel": null,
+      "flavors": null,
+      "harvestYear": null,
+      "description": null,
+      "imageUrl": "https://www.kultivarcafe.fr/wp-content/uploads/2026/12/26_SF_ET_AFU_J10_NAT_PHOTO1.webp",
+      "retailers": [
+        {
+          "site": "Kultivar",
+          "url": "https://www.kultivarcafe.fr/nos-cafes/ethiopie-yirgacheffe-naturel-ayele-fulasa/",
+          "price": 15.0,
+          "currency": "EUR",
+          "unitWeightG": null,
+          "priceNote": "à partir de",
+          "inStock": true,
+          "stockStatus": "instock"
+        }
+      ],
+      "available": true,
+      "firstSeenAt": "2026-12-28T14:06:28Z",
+      "lastSeenAt": "2026-12-28T14:06:28Z"
     }
   ]
 }

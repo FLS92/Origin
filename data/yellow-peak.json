@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.yellowpeak.fr/wp-content/uploads/elementor/thumbs/Logo-Yellow-Peak-torrefacteur-cafe-de-specialite-pau-1-qyp8s8axq94t7rcp0hmd3u4fj2k1o33ijao6rmhdw0.png"
   },
-  "scrapedAt": "2026-12-21T12:51:27Z",
+  "scrapedAt": "2026-12-28T14:05:12Z",
   "products": [
     {
       "id": "yellow-peak-cafe-doradito",
@@ -47,7 +47,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:47Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-cafe-alapi-honey-du-bresil",
@@ -81,7 +81,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:47Z",
       "lastSeenAt": "2026-12-21T12:51:27Z"
     },
@@ -153,7 +153,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:47Z",
       "lastSeenAt": "2026-12-21T12:51:27Z"
     },
@@ -188,7 +188,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:47Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-cafe-papou",
@@ -330,7 +330,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-26T10:56:29Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-cafe-black-inca",
@@ -363,7 +363,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-26T10:56:29Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-infusion-cascara",
@@ -396,7 +396,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-10-26T10:56:29Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-cafe-senegali-ethiopie",
@@ -427,7 +427,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-12-21T12:51:27Z",
       "lastSeenAt": "2026-12-21T12:51:27Z"
     },
@@ -462,7 +462,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-21T12:51:27Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-cafe-tchagra-ethiopie",
@@ -495,7 +495,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-21T12:51:27Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-cafe-ortalis-bresil",
@@ -528,7 +528,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-21T12:51:27Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     },
     {
       "id": "yellow-peak-cafe-ganga-ethiopie",
@@ -561,7 +561,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-21T12:51:27Z",
-      "lastSeenAt": "2026-12-21T12:51:27Z"
+      "lastSeenAt": "2026-12-28T14:05:12Z"
     }
   ]
 }

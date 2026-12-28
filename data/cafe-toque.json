@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.lecafetoque.fr/web/image/website/1/logo/Lecafetoque?unique=7f0a17a"
   },
-  "scrapedAt": "2026-12-21T12:48:50Z",
+  "scrapedAt": "2026-12-28T14:02:36Z",
   "products": [
     {
       "id": "cafe-toque-p941",
@@ -47,9 +47,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p318",
@@ -80,9 +80,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p435",
@@ -113,9 +113,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p407",
@@ -146,9 +146,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p406",
@@ -179,9 +179,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p396",
@@ -212,9 +212,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p309",
@@ -245,9 +245,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p204",
@@ -278,9 +278,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p205",
@@ -311,9 +311,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p434",
@@ -348,9 +348,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p319",
@@ -381,9 +381,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p321",
@@ -414,9 +414,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p284",
@@ -447,9 +447,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p260",
@@ -480,9 +480,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p206",
@@ -513,9 +513,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p283",
@@ -548,9 +548,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p263",
@@ -581,9 +581,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p209",
@@ -614,9 +614,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     },
     {
       "id": "cafe-toque-p264",
@@ -650,9 +650,9 @@
           "stockStatus": "instock"
         }
       ],
-      "available": false,
+      "available": true,
       "firstSeenAt": "2026-09-03T21:16:18Z",
-      "lastSeenAt": "2026-12-14T22:10:58Z"
+      "lastSeenAt": "2026-12-28T14:02:36Z"
     }
   ]
 }

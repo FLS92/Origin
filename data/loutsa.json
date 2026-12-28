@@ -11,7 +11,7 @@
     "notes": null,
     "logoUrl": "https://www.loutsa.fr/cdn/shop/files/logo_loutsa_bd792704-1484-4315-acae-e1dec4c59955.png?v=1779124029&width=1005"
   },
-  "scrapedAt": "2026-12-21T12:48:50Z",
+  "scrapedAt": "2026-12-28T14:02:24Z",
   "products": [
     {
       "id": "loutsa-cafe-salvador-apanea",
@@ -42,7 +42,7 @@
           "stockStatus": "instock"
         }
       ],
-      "available": true,
+      "available": false,
       "firstSeenAt": "2026-09-03T21:16:13Z",
       "lastSeenAt": "2026-12-21T12:48:50Z"
     },
@@ -160,7 +160,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-signature-mouffetard-1",
@@ -236,7 +236,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-bresil-peaberry",
@@ -311,7 +311,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-coffret-gastronomique",
@@ -416,7 +416,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-fazenda-rio",
@@ -455,7 +455,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-de-paris-bio",
@@ -494,7 +494,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-de-lyon-bio",
@@ -534,7 +534,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-copie-de-arhuaco-bio",
@@ -600,7 +600,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-italian-roast",
@@ -638,7 +638,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-espresso",
@@ -676,7 +676,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-arabica-indonesie-bio",
@@ -715,7 +715,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-deca-sueno",
@@ -753,7 +753,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-arabica-perou-bio",
@@ -792,7 +792,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-colombie-bio-voile-ocean-clean",
@@ -832,7 +832,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-arabica-ethiopie",
@@ -871,7 +871,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-09-03T21:16:13Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-solidaire-octobre-rose",
@@ -1036,7 +1036,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-16T13:30:28Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-mitapila-ouganda",
@@ -1069,7 +1069,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-16T13:30:28Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-kenya-kiriga",
@@ -1102,7 +1102,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-23T15:50:04Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-grand-cru-de-colombie-el-diviso",
@@ -1135,7 +1135,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-cafe-grand-cru-de-colombie-zarza",
@@ -1168,7 +1168,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-coffret-pure-origine",
@@ -1201,7 +1201,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-le-coffret-prestige",
@@ -1236,7 +1236,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-11-30T16:45:24Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-coffret-cafe-filtre-trio",
@@ -1269,7 +1269,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-07T16:48:26Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-pack-decouverte-cafe-de-specialite-loutsa",
@@ -1302,7 +1302,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-14T22:10:48Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     },
     {
       "id": "loutsa-colis-couleur-cafe",
@@ -1335,7 +1335,7 @@
       ],
       "available": true,
       "firstSeenAt": "2026-12-14T22:10:48Z",
-      "lastSeenAt": "2026-12-21T12:48:50Z"
+      "lastSeenAt": "2026-12-28T14:02:24Z"
     }
   ]
 }
